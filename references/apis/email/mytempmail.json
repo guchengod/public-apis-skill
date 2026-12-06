@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "email/mytempmail",
+  "name": "MyTempMail",
+  "category": "Email",
+  "description": "Disposable receive-only inboxes for testing signup and verification emails",
+  "documentation_url": "https://mytempmail.cc/developers/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "74087be6996ba7962e02700c4670ee8ee130c7ed27e31b0b8c6d412525c9fe80"
+  }
+}

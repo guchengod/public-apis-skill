@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "patent/namecheck",
+  "name": "NameCheck",
+  "category": "Patent",
+  "description": "Free US trademark search and YouTube handle check, no key required",
+  "documentation_url": "https://getnamecheck.xyz/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b14c33ee01801c005fa37d1c2200ad6e7fb94bba3c8e80d64ebd052039319313"
+  }
+}

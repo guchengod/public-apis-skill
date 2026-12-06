@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/clipcloud",
+  "name": "ClipCloud",
+  "category": "Machine Learning",
+  "description": "Text-to-image generation in 35 styles, prompts in any language, 25 free images a day",
+  "documentation_url": "https://clipcloud.cliplabs.top/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__MACHINE_LEARNING__CLIPCLOUD__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "fbb887f5421ee2eecd58a007aa1def414005b4084a92edfdbd86358fa4e1595e"
+  }
+}

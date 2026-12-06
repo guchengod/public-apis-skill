@@ -4,7 +4,7 @@
   "name": "Smart Image Enhancement",
   "category": "Documents & Productivity",
   "description": "Performs image upscaling by adding detail to images through multiple super-resolution algorithms",
-  "documentation_url": "https://apilayer.com/marketplace/image_enhancement-api",
+  "documentation_url": "https://apilayer.com/developers/suite",
   "auth": {
     "type": "apiKey",
     "required": true,
@@ -22,6 +22,6 @@
   },
   "source": {
     "repository": "https://github.com/public-apis/public-apis",
-    "fingerprint": "d1d3f259e43b1dc2755a31343fdf4457e692fac32d24b2718d6fe2d7dc1afa58"
+    "fingerprint": "fb979aac68cbad5ba8f8ab33a39287d0feac3272c6b6dbe251e1452c9a9c4081"
   }
 }

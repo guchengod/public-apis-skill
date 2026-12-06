@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "shopping/compsapi",
+  "name": "CompsAPI",
+  "category": "Shopping",
+  "description": "Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces",
+  "documentation_url": "https://compsapi.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SHOPPING__COMPSAPI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5648354321936cc0560accbe14c11396c694c5eac149bb93d0357675011ee5d2"
+  }
+}

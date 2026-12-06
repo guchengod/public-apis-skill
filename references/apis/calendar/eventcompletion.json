@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "calendar/eventcompletion",
+  "name": "EventCompletion",
+  "category": "Calendar",
+  "description": "Source-verified dates for sports events, festivals and French school holidays",
+  "documentation_url": "https://eventcompletion.com/agents",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1e80778dc5dc5a6d95b96527794aa6bfb1825828a1543c00e936a610c37afdcb"
+  }
+}

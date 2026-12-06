@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "social/socialtap",
+  "name": "SocialTap",
+  "category": "Social",
+  "description": "Public profiles, posts, comments and transcripts from 35 social platforms in one schema",
+  "documentation_url": "https://socialtap.dev/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SOCIAL__SOCIALTAP__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f31566ab065d003f562ed8cd42d94987baadbaf81ed590045a1c4883944e42b4"
+  }
+}

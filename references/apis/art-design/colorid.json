@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "art-design/colorid",
+  "name": "ColorID",
+  "category": "Art & Design",
+  "description": "Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code",
+  "documentation_url": "https://colorid.org/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "352e2d76e9bfb2dcb7875be3bdfde01aef102094ca05f4ea4df1d032b4dbaf3c"
+  }
+}

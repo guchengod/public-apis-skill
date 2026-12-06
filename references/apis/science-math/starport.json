@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "science-math/starport",
+  "name": "Starport",
+  "category": "Science & Math",
+  "description": "Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming",
+  "documentation_url": "https://starport.im/data/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f0b75429eb69a159a7d6dd858ce0c9d57e00ef42dfc25ed577436521176d464f"
+  }
+}

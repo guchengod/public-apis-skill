@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "business/belfirm",
+  "name": "Belfirm",
+  "category": "Business",
+  "description": "Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames",
+  "documentation_url": "https://belfirm.be/en/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BUSINESS__BELFIRM__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "edd423d66d18d84078d9a3467ba0f1118dc3731854203e5f975d4184cf215b12"
+  }
+}

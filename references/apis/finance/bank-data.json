@@ -4,7 +4,7 @@
   "name": "Bank Data",
   "category": "Finance",
   "description": "Instant IBAN and SWIFT number validation across the globe",
-  "documentation_url": "https://apilayer.com/marketplace/bank_data-api",
+  "documentation_url": "https://apilayer.com/developers/suite",
   "auth": {
     "type": "apiKey",
     "required": true,
@@ -22,6 +22,6 @@
   },
   "source": {
     "repository": "https://github.com/public-apis/public-apis",
-    "fingerprint": "2ed577295c67e19e59a84bc895fcdfb37545a65c36a472a2ac5b38418a8302fc"
+    "fingerprint": "5dbcdf8ce04c545cd563c139e8a20e3d5ce957da823aa77ed9be594a512b9853"
   }
 }

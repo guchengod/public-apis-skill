@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "food-drink/healthyfastfood",
+  "name": "HealthyFastFood",
+  "category": "Food & Drink",
+  "description": "Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries",
+  "documentation_url": "https://healthyfastfood.org/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "03699c6c457231421c5acbcdc0950994faa579d4bca72d32f90520f757c2fda9"
+  }
+}

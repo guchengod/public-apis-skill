@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/parseaddr",
+  "name": "ParseAddr",
+  "category": "Geocoding",
+  "description": "Split free-text postal addresses into structured fields",
+  "documentation_url": "https://parseaddr.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__GEOCODING__PARSEADDR__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "be5ca5027698caf1413c0c5d75b4f6f9f4513259004013d7c1facfc47193c1a8"
+  }
+}

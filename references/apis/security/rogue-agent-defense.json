@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "security/rogue-agent-defense",
+  "name": "Rogue-Agent Defense",
+  "category": "Security",
+  "description": "Runtime defense for AI agents: injection guards & egress control",
+  "documentation_url": "https://rogue-defense.getingeniousai.com/openapi.json",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SECURITY__ROGUE_AGENT_DEFENSE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5be6d4b5df9ef3115a804ddb404dac01bde974399a10b543725a0f29ed395324"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/postalcr",
+  "name": "PostalCR",
+  "category": "Geocoding",
+  "description": "Costa Rica postal codes for every province, canton and district, plus towns and beaches",
+  "documentation_url": "https://postalcr.dev/en/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "fc66c56cec0880280e0e8b5c515b4d357c7939dd31097977bd098ccd31f10339"
+  }
+}
