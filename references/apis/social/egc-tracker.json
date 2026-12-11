@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "social/egc-tracker",
+  "name": "EGC Tracker",
+  "category": "Social",
+  "description": "Winning posts, hooks and team playbooks from tech company founders and employees on X",
+  "documentation_url": "https://egctracker.com/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ada86ff528f488901c077a875facb9609215d1ee04c351c3feb2fcf3770f5063"
+  }
+}

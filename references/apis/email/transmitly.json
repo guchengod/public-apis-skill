@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "email/transmitly",
+  "name": "Transmitly",
+  "category": "Email",
+  "description": "Transactional email API and SMTP relay with inbound inboxes and delivery states",
+  "documentation_url": "https://transmitly.io/docs/api-reference",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__EMAIL__TRANSMITLY__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "15966ec828681394589e29b09a69ea823f12b52a603c381bfb11e72beff8a7b9"
+  }
+}

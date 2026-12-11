@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "finance/descriptorapi",
+  "name": "DescriptorAPI",
+  "category": "Finance",
+  "description": "Turn raw card statement lines into clean merchant data, Arabic script included",
+  "documentation_url": "https://descriptorapi.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FINANCE__DESCRIPTORAPI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "21ebd9980ea345a69db500748f4281ffbb5d53ab856727d968c37aa70aeb24e7"
+  }
+}

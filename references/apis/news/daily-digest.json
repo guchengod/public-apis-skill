@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "news/daily-digest",
+  "name": "Daily Digest",
+  "category": "News",
+  "description": "News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines",
+  "documentation_url": "https://dailydigest.com/developers/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__NEWS__DAILY_DIGEST__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3e21cabcfb9203004e56a87eddb7cdda689aebea4c08a1f652c285cc08072af8"
+  }
+}

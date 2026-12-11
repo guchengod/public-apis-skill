@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "data-validation/qelka",
+  "name": "Qelka",
+  "category": "Data Validation",
+  "description": "Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN and LEI; free tier",
+  "documentation_url": "https://qelka.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DATA_VALIDATION__QELKA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "af89fa8492387772375c622f82c65cf3b0374cb3a3e79a68322bbf3ad8b7c5bc"
+  }
+}

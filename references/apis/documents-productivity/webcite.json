@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/webcite",
+  "name": "Webcite",
+  "category": "Documents & Productivity",
+  "description": "Parse documents to Markdown with OCR and verify claims against sources with citations",
+  "documentation_url": "https://webcite.co/api-docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DOCUMENTS_PRODUCTIVITY__WEBCITE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "46c218e4a9763c907e45bd6ccd35ed05095d26b65b3865c081f5794cc2db8755"
+  }
+}

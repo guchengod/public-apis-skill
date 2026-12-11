@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "anime/one-piece",
+  "name": "One Piece",
+  "category": "Anime",
+  "description": "One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec",
+  "documentation_url": "https://www.onepieceapi.com/documentation",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e40a34899b3ee4c5c7fdad708e7767f819f0f301812afce57ac763fbb3272394"
+  }
+}

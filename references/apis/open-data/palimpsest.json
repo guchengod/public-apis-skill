@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/palimpsest",
+  "name": "Palimpsest",
+  "category": "Open Data",
+  "description": "Revision-safe China economic observations and censorship measurement datasets with keyless MCP",
+  "documentation_url": "https://www.palimpsest.info",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "06a8dd4c6a2930eae1a7ac7f085754592278dffc663dfd5a027e3b7f85727de5"
+  }
+}

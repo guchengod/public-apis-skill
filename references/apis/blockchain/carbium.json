@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "blockchain/carbium",
+  "name": "Carbium",
+  "category": "Blockchain",
+  "description": "Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint",
+  "documentation_url": "https://carbium.sh/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BLOCKCHAIN__CARBIUM__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "6804bf1bf25b69bc7f8bd0019e5b10da4392d73076113663739b1355f1b83ffc"
+  }
+}

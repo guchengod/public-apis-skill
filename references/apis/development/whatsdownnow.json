@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/whatsdownnow",
+  "name": "WhatsDownNow",
+  "category": "Development",
+  "description": "Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks",
+  "documentation_url": "https://whatsdownnow.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0d19fe442a67ff4036a17548a033311153e9977dc57c1195101dfab953577b2d"
+  }
+}

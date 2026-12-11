@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "email/email-verifier",
+  "name": "Email Verifier",
+  "category": "Email",
+  "description": "Verify emails for deliverability, disposable domains, role addresses and typos",
+  "documentation_url": "https://emailverifier.dev/docs/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__EMAIL__EMAIL_VERIFIER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c9125285e2fa27dde2643db058d7e1312c266e0d26e3661853b49c1d3b6e07e8"
+  }
+}

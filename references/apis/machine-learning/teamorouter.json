@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/teamorouter",
+  "name": "TeamoRouter",
+  "category": "Machine Learning",
+  "description": "One API key for Claude, GPT, Gemini, DeepSeek and more via OpenAI and Anthropic-compatible APIs",
+  "documentation_url": "https://teamorouter.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__MACHINE_LEARNING__TEAMOROUTER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "56d7b1d695974660fa7578229407e8945c008fde40ea89ad7d67383870d95460"
+  }
+}

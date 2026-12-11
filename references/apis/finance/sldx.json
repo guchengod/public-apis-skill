@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "finance/sldx",
+  "name": "SLDX",
+  "category": "Finance",
+  "description": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
+  "documentation_url": "https://api.sldx.com.br/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FINANCE__SLDX__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "92b88b605184fc4905635167060d3af3d3fdfb9ba450e1d5503f9bcdf7cd404d"
+  }
+}

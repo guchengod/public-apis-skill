@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/crypto-cycle-index",
+  "name": "Crypto Cycle Index",
+  "category": "Cryptocurrency",
+  "description": "Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON",
+  "documentation_url": "https://cryptocycleindex.com/data/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1136594f361ef8ef8f262f90c76fcad45c3e12a693d3009770764040557b20d7"
+  }
+}

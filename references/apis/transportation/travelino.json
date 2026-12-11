@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "transportation/travelino",
+  "name": "Travelino",
+  "category": "Transportation",
+  "description": "Vacation rental listings, availability, price quotes and bookings",
+  "documentation_url": "https://travelino.com/developers/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__TRANSPORTATION__TRAVELINO__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "88f21e5ef39491416680e0e83109c800372265095e0066160269013acf11977a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "security/boundaryvault",
+  "name": "BoundaryVault",
+  "category": "Security",
+  "description": "Post-hoc agent log forensics & disclosure packets",
+  "documentation_url": "https://boundaryvault.getingeniousai.com/openapi.json",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SECURITY__BOUNDARYVAULT__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7d5059572506e675fd08581342717c5c73bdb80e79dc5923d3699bb1adc6ece3"
+  }
+}

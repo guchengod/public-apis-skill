@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/quranenc",
+  "name": "QuranEnc",
+  "category": "Books",
+  "description": "Multilingual Quran verse translations, explanations, and audio",
+  "documentation_url": "https://quranenc.com/en/home/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "853551e6f63c3e488009c04e82690e25c6bd394dc539732218a813fa4fa1862d"
+  }
+}

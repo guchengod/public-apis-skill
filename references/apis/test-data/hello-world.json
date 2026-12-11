@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "test-data/hello-world",
+  "name": "Hello World",
+  "category": "Test Data",
+  "description": "Multi-language \"Hello World\" greetings in JSON with typographic variants",
+  "documentation_url": "https://vorodev.com/api/helloworld",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "914929adf021798b2eed60f39f23ffbefb9f2e2ffa84b0787b6803ebabea8ef1"
+  }
+}

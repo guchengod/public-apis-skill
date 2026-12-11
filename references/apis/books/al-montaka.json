@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/al-montaka",
+  "name": "Al Montaka",
+  "category": "Books",
+  "description": "Islamic research content, subject categories, metadata, and filters",
+  "documentation_url": "https://content.mofeed.org/Api/api-documentation",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ea6a314f34674a580ece7cc743465d483ab9607901c1ac4aafa283074f65c778"
+  }
+}

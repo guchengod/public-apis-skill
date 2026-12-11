@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/base64hub",
+  "name": "base64hub",
+  "category": "Development",
+  "description": "Encode, decode and validate Base64, standard and URL-safe, with no key and no sign-up",
+  "documentation_url": "https://base64hub.com/docs/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d0ad1ab46f3da16769d73d58d6c525a711686728003e1a874fbe6b6c60af4c1a"
+  }
+}
