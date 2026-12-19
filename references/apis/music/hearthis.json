@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "music/hearthis",
+  "name": "Hearthis",
+  "category": "Music",
+  "description": "Music and DJ mixes: tracks, profiles, sets, groups, genres and search",
+  "documentation_url": "https://hearthis.at/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "4261f7af6e0d49285df81d3e43085e21c486308f02d6b47fe62cff34dfde389b"
+  }
+}

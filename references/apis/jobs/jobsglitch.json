@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "jobs/jobsglitch",
+  "name": "JobsGlitch",
+  "category": "Jobs",
+  "description": "Over a million live jobs from employers' own hiring systems, filterable by skills, pay and seniority",
+  "documentation_url": "https://jobsglitch.com/developer",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__JOBS__JOBSGLITCH__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d90a02da8fe63c8473b2f5e247415b2210d4473478263f588206cfd50d94c33f"
+  }
+}

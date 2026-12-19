@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "security/mandateguard",
+  "name": "MandateGuard",
+  "category": "Security",
+  "description": "Spending-policy layer for AI agents with signed mandate receipts",
+  "documentation_url": "https://mandateguard.getingeniousai.com/openapi.json",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SECURITY__MANDATEGUARD__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0586647844b734ec059300269c1cccb8f01f8d77b6ca4559195076f4a6ee02aa"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "food-drink/vietnamese-food",
+  "name": "Vietnamese Food",
+  "category": "Food & Drink",
+  "description": "Free JSON API of traditional Vietnamese foods, drinks, ingredients, and recipes",
+  "documentation_url": "https://github.com/dangduycuong/vietnamese-food-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ca5cf50c965111a1d5cedddd7c90a143d0b5e2c81121d82c1935c5022cd79fee"
+  }
+}

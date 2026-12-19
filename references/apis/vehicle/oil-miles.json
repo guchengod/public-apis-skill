@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "vehicle/oil-miles",
+  "name": "Oil & Miles",
+  "category": "Vehicle",
+  "description": "US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions",
+  "documentation_url": "https://oilandmiles.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "9f295c434c162bb623d8ad1239e49498725090fe01b9bab03b171ce8ce6527ef"
+  }
+}

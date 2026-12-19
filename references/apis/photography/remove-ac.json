@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "photography/remove-ac",
+  "name": "remove.ac",
+  "category": "Photography",
+  "description": "Remove image backgrounds up to 50 MP with a remove.bg-compatible REST API",
+  "documentation_url": "https://remove.ac/api-info",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__PHOTOGRAPHY__REMOVE_AC__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8bc38f1a30e006c25bedcdd75a6127eef2ddc8a117ceb54543acf03359f2c012"
+  }
+}

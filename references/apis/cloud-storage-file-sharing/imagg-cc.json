@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "cloud-storage-file-sharing/imagg-cc",
+  "name": "imagg.cc",
+  "category": "Cloud Storage & File Sharing",
+  "description": "Image hosting with direct image links and a free API key",
+  "documentation_url": "https://imagg.cc/api/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__CLOUD_STORAGE_FILE_SHARING__IMAGG_CC__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "eddb379b6a133580036fbb88086025d8e8f3e470293157eee60d9be6fb643516"
+  }
+}

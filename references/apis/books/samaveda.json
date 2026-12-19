@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/samaveda",
+  "name": "Samaveda",
+  "category": "Books",
+  "description": "Kauthuma Samhita in Sanskrit with Sama accents and continuous mantra numbering",
+  "documentation_url": "https://vedicscriptures.github.io/docs/samaveda/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a6d96fdf02288b7a1013ae2796b9900903df89fe07831bf63fd2c60e9a8d8815"
+  }
+}

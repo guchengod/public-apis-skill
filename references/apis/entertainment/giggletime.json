@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "entertainment/giggletime",
+  "name": "GiggleTime",
+  "category": "Entertainment",
+  "description": "Family-friendly joke of the day in 26 languages, with translated labels",
+  "documentation_url": "https://www.giggletime.app/en/widget",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1fbbdbe21e950b39b9cfaae62d8d5ba4d2af54ef73c798e4a27756fe3185a1ef"
+  }
+}

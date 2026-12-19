@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "health/wimsta-formula-registry",
+  "name": "WIMSTA Formula Registry",
+  "category": "Health",
+  "description": "Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON",
+  "documentation_url": "https://wimsta.com/registry/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "860dbb6c261ff46d96b64f7d354236dbcddbc3bf0f2964702fa3dde522ce2404"
+  }
+}

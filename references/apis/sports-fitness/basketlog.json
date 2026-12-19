@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/basketlog",
+  "name": "Basketlog",
+  "category": "Sports & Fitness",
+  "description": "Pre-game NBA win probabilities and projected scores for every game, plus season CSV history",
+  "documentation_url": "https://basketlog-app.com/en/app/donnees",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0b494db40dcb1591df3e3d6e04b8191cdf86f017eb0b9601b36c4a77fff2d5e4"
+  }
+}

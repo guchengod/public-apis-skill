@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/tronenergyfrog",
+  "name": "TronEnergyFrog",
+  "category": "Cryptocurrency",
+  "description": "TRON Energy rental prices with 7-day history and the TRX burn they replace",
+  "documentation_url": "https://api.tronenergyfrog.com/v1/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "813a2941c8422ff62ebf0a7120513cfecea12ae51e135c70681ea61453756c8b"
+  }
+}

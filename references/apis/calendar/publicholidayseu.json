@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "calendar/publicholidayseu",
+  "name": "PublicHolidaysEU",
+  "category": "Calendar",
+  "description": "Public holidays for 27 European countries, 2025-2028, from primary government sources",
+  "documentation_url": "https://www.publicholidayseu.com/sources#api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a282cc3a35e87e3fcb751c77e6f5c2f4d7b4c3ea7abd2d6d7d2aa308ef08e380"
+  }
+}

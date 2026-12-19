@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "social/ampost",
+  "name": "Ampost",
+  "category": "Social",
+  "description": "Publish and schedule posts on 11 social networks from one API, with a free tier",
+  "documentation_url": "https://ampost.io/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SOCIAL__AMPOST__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "fa0036207883731d337fba29a8b440c1e86b9084cc1442c0968b713a65b8cd67"
+  }
+}

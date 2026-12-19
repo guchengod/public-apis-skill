@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "calendar/markets-open",
+  "name": "Markets Open",
+  "category": "Calendar",
+  "description": "Trading days, holidays and half days for 24 markets incl. China futures and Stock Connect",
+  "documentation_url": "https://marketsopen.today/datasets",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f73170c9832dfdc7eafc37aabce1e66645e3dd2b2238a32798b6e1c4e0620e0e"
+  }
+}

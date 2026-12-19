@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "text-analysis/slopcheck",
+  "name": "SlopCheck",
+  "category": "Text Analysis",
+  "description": "Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key",
+  "documentation_url": "https://slopcheck.io/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "85431cf33de12e9d2884f07ca60341285ff6e395e4fd2a54cb3d50a6efa491de"
+  }
+}

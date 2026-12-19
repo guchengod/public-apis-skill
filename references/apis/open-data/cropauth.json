@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/cropauth",
+  "name": "cropauth",
+  "category": "Open Data",
+  "description": "German and French plant protection product authorisations, with a dated daily change feed",
+  "documentation_url": "https://cropauth-api.axolo6.workers.dev/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "00eecd804d4cd8ac9f3a991632b6ae40a6223987434a9eb9aad2c4bfd12d93ee"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/yople",
+  "name": "Yople",
+  "category": "Documents & Productivity",
+  "description": "Retrieve workflow steps, responsible roles and approval gates as JSON",
+  "documentation_url": "https://yople.org/agents",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c3b43d0e5a057e800db0da26f610fe363523f7bdda315f2756f45e461d1de719"
+  }
+}

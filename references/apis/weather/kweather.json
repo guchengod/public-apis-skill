@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "weather/kweather",
+  "name": "KWeather",
+  "category": "Weather",
+  "description": "Korean neighborhood-level weather, forecasts, fine dust and warnings",
+  "documentation_url": "https://api.kweather.co.kr/docs/kw-current",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__WEATHER__KWEATHER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "54096536f66b8d3f0d5dd7f5ec8eab5a6be9239c67c22851c68a1e16685071dc"
+  }
+}

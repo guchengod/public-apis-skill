@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/prosto-tools",
+  "name": "Prosto Tools",
+  "category": "Open Data",
+  "description": "Live internet and service outage status in Russia",
+  "documentation_url": "https://tools.prostoi.net/en/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0d587f4d8c0a20fecad894729f3ed921c35177a2e608bed2ea18e205fa8947ab"
+  }
+}

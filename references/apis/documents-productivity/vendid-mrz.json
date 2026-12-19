@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/vendid-mrz",
+  "name": "VendID MRZ",
+  "category": "Documents & Productivity",
+  "description": "Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified",
+  "documentation_url": "https://vend-id.com/sdk/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DOCUMENTS_PRODUCTIVITY__VENDID_MRZ__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1b6181d654d3055f7a924487b74d38565ce79c638ec8fb50d1b9de5c72f80d03"
+  }
+}

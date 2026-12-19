@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "science-math/vps-scouter",
+  "name": "VPS Scouter",
+  "category": "Science & Math",
+  "description": "Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0",
+  "documentation_url": "https://vpsscouter.com/data",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2a4d5ef05e3ebe34f2f975337986ccf1f8dbcbd3a1494822e5c7480c3707fc38"
+  }
+}

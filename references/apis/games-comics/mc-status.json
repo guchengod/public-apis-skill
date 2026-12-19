@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/mc-status",
+  "name": "MC-Status",
+  "category": "Games & Comics",
+  "description": "Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime",
+  "documentation_url": "https://www.mc-status.com/en/api-docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "aaf6acc4dff6da03aad60302fa926b72ecaeb2fb697d285fd09033a7278b17fc"
+  }
+}

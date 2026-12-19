@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "finance/japan-alternative-data-edinet",
+  "name": "Japan Alternative Data (EDINET)",
+  "category": "Finance",
+  "description": "EDINET filings, large-holding reports and tender offers for Japanese listed companies as JSON",
+  "documentation_url": "https://vivlica.vivlica.workers.dev/docs/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FINANCE__JAPAN_ALTERNATIVE_DATA_EDINET__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "09f040cd1286abb6e0fdd9f5838a7d3f422e288124a7bda0218992d87ce2c653"
+  }
+}

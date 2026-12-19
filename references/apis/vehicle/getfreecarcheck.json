@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "vehicle/getfreecarcheck",
+  "name": "GetFreeCarCheck",
+  "category": "Vehicle",
+  "description": "UK car reliability, MOT faults, mileage norms, recalls and CO2 by model from DVSA MOT tests",
+  "documentation_url": "https://getfreecarcheck.co.uk/developers/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b8e52c8cd1d830a59191e89f1459f166f19488b9004c83c443bdca5fa63f6711"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "events/sabaki-dance",
+  "name": "Sabaki Dance",
+  "category": "Events",
+  "description": "Salsa, bachata and kizomba parties, workshops and festivals in Europe and worldwide",
+  "documentation_url": "https://sabaki.dance/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__EVENTS__SABAKI_DANCE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d082a07562152561a82633220b690aa4427ee3a6ef79c37ea83fc0386196ffd0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "government/freetender",
+  "name": "FreeTender",
+  "category": "Government",
+  "description": "Open public tenders and grants from 200+ countries as JSON Feed, RSS and ICS",
+  "documentation_url": "https://freetender.net/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "01fdec21fdfb876990f7f864250ee0a7880e1549c8554f8aa04c73c8d7e3eeda"
+  }
+}

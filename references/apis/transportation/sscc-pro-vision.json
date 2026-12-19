@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "transportation/sscc-pro-vision",
+  "name": "SSCC Pro Vision",
+  "category": "Transportation",
+  "description": "GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction",
+  "documentation_url": "https://pormenores.net/sscc/sscc-api-guide.html",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "4af31080f61004f0830240139f821ec8d3774a8b6869ad7cb701c2ad8a36fb54"
+  }
+}

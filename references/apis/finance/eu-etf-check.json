@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/eu-etf-check",
+  "name": "EU ETF Check",
+  "category": "Finance",
+  "description": "EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs",
+  "documentation_url": "https://api.ucitsfinder.com/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c3dc2b256e9face0d14872d935ca1e937ff6bc21d760427eaa73440c0f9ea1b6"
+  }
+}

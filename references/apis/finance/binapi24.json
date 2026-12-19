@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "finance/binapi24",
+  "name": "BinAPI24",
+  "category": "Finance",
+  "description": "BIN lookup: issuing bank, country, brand, card type and prepaid flag from the first 6 to 8 digits",
+  "documentation_url": "https://binapi24.com/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FINANCE__BINAPI24__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "886ad3383af941a94fdca05dcb0d0e2c82ed4ffc701b2ac7c3f2d70f0188720f"
+  }
+}

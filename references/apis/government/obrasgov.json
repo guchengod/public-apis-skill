@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "government/obrasgov",
+  "name": "Obrasgov",
+  "category": "Government",
+  "description": "Data on federally funded public works in Brazil, including projects, contracts and progress",
+  "documentation_url": "https://api-publica.obrasgov.gestao.gov.br/obras/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8f74799e19c5c6607939d442aeb3577b71f01835a5ff0c4373fbf97eae3a8a73"
+  }
+}

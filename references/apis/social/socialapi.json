@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "social/socialapi",
+  "name": "SocialAPI",
+  "category": "Social",
+  "description": "Public profiles, posts, comments and trends from TikTok, Instagram, YouTube, X, Reddit and more",
+  "documentation_url": "https://socialapi.sh/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SOCIAL__SOCIALAPI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e6de5999665a2fc093bc50db9076faeae198ee76f22f4c14ec7d4fd64701ad3b"
+  }
+}

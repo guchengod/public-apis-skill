@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "finance/yieldterminal-pro",
+  "name": "YieldTerminal Pro",
+  "category": "Finance",
+  "description": "Quarterly revenue, net income and EPS read from company results filings, each with its SEC link",
+  "documentation_url": "https://yieldterminalpro.com/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FINANCE__YIELDTERMINAL_PRO__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0df40f0e549e26e7a38f907ec10dcb6d46fe328df8b8aaabd3d92ec893e84385"
+  }
+}

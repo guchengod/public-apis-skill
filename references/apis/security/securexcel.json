@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "security/securexcel",
+  "name": "SecureXcel",
+  "category": "Security",
+  "description": "DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain",
+  "documentation_url": "https://securexcel.com/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3b41a3f84d5c8e247d7f919c711588a6a0d5300baa0f3f388e650f9c702f96d7"
+  }
+}

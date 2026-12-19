@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "news/monitor-the-situation",
+  "name": "Monitor the Situation",
+  "category": "News",
+  "description": "Live world events geolocated from news, agencies and X posts, with severity and sources",
+  "documentation_url": "https://monitor-the-situation.com/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__NEWS__MONITOR_THE_SITUATION__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "9e9af8e226a054a5e87f3abbb631c38615e9e68b41bfd41c15239e087747cca3"
+  }
+}

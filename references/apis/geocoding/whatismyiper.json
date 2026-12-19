@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/whatismyiper",
+  "name": "WhatIsMyIPer",
+  "category": "Geocoding",
+  "description": "IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date",
+  "documentation_url": "https://whatismyiper.com/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "9a7e320f09898ba2c7cc153dd6d772fd28f68bf727fb26471728101a23d6c283"
+  }
+}

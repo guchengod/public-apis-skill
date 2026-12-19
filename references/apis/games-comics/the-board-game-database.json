@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/the-board-game-database",
+  "name": "The Board Game Database",
+  "category": "Games & Comics",
+  "description": "Board games in 7 languages: players, play time, designers, publishers, awards and rules",
+  "documentation_url": "https://docs.theboardgamedb.com/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1f45593c69e3b2a5793875c9f2da2ecad5daab1e5a461e6ac7deeaf9a8ff7c16"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/yajurveda",
+  "name": "Yajurveda",
+  "category": "Books",
+  "description": "Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra",
+  "documentation_url": "https://vedicscriptures.github.io/docs/yajurveda/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0db815f28a0bd3db53a2086472ab1107096605e2a9ed339fbe565369e9b2a717"
+  }
+}
