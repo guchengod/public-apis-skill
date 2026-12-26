@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/rentley-pdf",
+  "name": "Rentley PDF",
+  "category": "Documents & Productivity",
+  "description": "PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages",
+  "documentation_url": "https://rentleyai.com/pdf-to-text-api.html",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DOCUMENTS_PRODUCTIVITY__RENTLEY_PDF__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b7055866fe7d9c75d0c9f5f8fb7a8a98c7847b28d5b004deb31cbfb1aae3aa3b"
+  }
+}

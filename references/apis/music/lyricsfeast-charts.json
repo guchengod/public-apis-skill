@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "music/lyricsfeast-charts",
+  "name": "LyricsFeast Charts",
+  "category": "Music",
+  "description": "Trending songs and Apple Music charts with links to lyrics in 8 languages",
+  "documentation_url": "https://lyricsfeast.com/charts-api.html",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e68e4947b168f724db3120a59abdffd346c41d5d1f0f3c096ff72775eb992bf8"
+  }
+}

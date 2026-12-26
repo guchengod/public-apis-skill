@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "security/certifieddata",
+  "name": "CertifiedData",
+  "category": "Security",
+  "description": "Verify signed Ed25519 certificates and receipts for datasets and AI artifacts",
+  "documentation_url": "https://certifieddata.io/docs/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ebbf4c2fe5f9c6381e36e47c4f09d1139c88fff20d9ae628f31658d52ae83b5c"
+  }
+}

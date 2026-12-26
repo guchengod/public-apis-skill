@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "shopping/glowjakt",
+  "name": "Glowjakt",
+  "category": "Shopping",
+  "description": "Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN",
+  "documentation_url": "https://glowjakt.se/openapi.json",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "24fd17df86321b88fffc8f30fdce6dfcfe3ca8b1a2d8ecfd6f07c890496e430a"
+  }
+}

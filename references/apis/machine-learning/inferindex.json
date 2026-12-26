@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/inferindex",
+  "name": "InferIndex",
+  "category": "Machine Learning",
+  "description": "LLM API prices by provider with conditions, price history and cost estimates",
+  "documentation_url": "https://inferindex.dev/en/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a344c945cb0a6e194985d1cd23df09d3916ed40c10bf1a53d22c5518fae0ad85"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/geloky",
+  "name": "Geloky",
+  "category": "Geocoding",
+  "description": "Worldwide geocoding and reverse geocoding in batches of 100, road distances and nearest locations",
+  "documentation_url": "https://rapidapi.com/samsandr1996-4VrhG4ruory/api/geocoding-forward-and-reverse",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__GEOCODING__GELOKY__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e049e31868789d9182e0279a9cb1787d73345f64a27ab5b2e3fe15c62afe4cbe"
+  }
+}

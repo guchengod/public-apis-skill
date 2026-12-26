@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "email/zerobounce",
+  "name": "ZeroBounce",
+  "category": "Email",
+  "description": "Validate and score email addresses, find business emails and check recent inbox activity",
+  "documentation_url": "https://www.zerobounce.net/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__EMAIL__ZEROBOUNCE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "154e20f7b8aa0e16832e2235c22ac3dd6c9d7d77ebb18690a4493344cdbda887"
+  }
+}

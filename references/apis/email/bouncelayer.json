@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "email/bouncelayer",
+  "name": "BounceLayer",
+  "category": "Email",
+  "description": "Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all",
+  "documentation_url": "https://bouncelayer.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__EMAIL__BOUNCELAYER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "9838b0b063bcb6db8be96721a47b73ccf4158da7c5ab5ebc5b6efd8861800480"
+  }
+}

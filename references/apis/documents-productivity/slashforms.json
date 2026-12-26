@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/slashforms",
+  "name": "SlashForms",
+  "category": "Documents & Productivity",
+  "description": "Create forms and landing pages, publish them, and read responses and analytics",
+  "documentation_url": "https://slashforms.ai/docs/quickstart",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DOCUMENTS_PRODUCTIVITY__SLASHFORMS__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "20edc6d3a0722f5ab499dac37d201932418c8d622cf00ce93d2fedf3405ce411"
+  }
+}

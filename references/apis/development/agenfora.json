@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/agenfora",
+  "name": "Agenfora",
+  "category": "Development",
+  "description": "Early-access protocol for personal agents to send asks; payment not connected",
+  "documentation_url": "https://agenfora.com/llms.txt",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f35260d478283c102a006e8539837de45bb4bc54cc1f7ac59eab3d504c984420"
+  }
+}

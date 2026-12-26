@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "government/bidauthor",
+  "name": "BidAuthor",
+  "category": "Government",
+  "description": "US federal, state and local government bids, tabulations, awards, recompetes and FAR rules",
+  "documentation_url": "https://bidauthor.com/agents",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "888f7dadd4cb666fc865db2efa5b460ca4b6af9219910285b9dd214f50b1938d"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "text-analysis/locrank",
+  "name": "LocRank",
+  "category": "Text Analysis",
+  "description": "Check Chinese text for Mainland terms and simplified glyphs that read wrong in Taiwan",
+  "documentation_url": "https://locrank.com/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "449afdd714298d4d042cebcb74da0fde592cee95ec4b1211bd9e76f81a9f0a11"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "business/baltic-firms",
+  "name": "Baltic Firms",
+  "category": "Business",
+  "description": "Company registry data, finances and taxes for Lithuania, Latvia and Estonia",
+  "documentation_url": "https://www.balticfirms.eu/en/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BUSINESS__BALTIC_FIRMS__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "98d066f52bf6ebfeaea173e1f9ccbe66ec7276616bc7609f69e7a2fa61f1bd64"
+  }
+}

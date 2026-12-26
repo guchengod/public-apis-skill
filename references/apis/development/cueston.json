@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/cueston",
+  "name": "Cueston",
+  "category": "Development",
+  "description": "Create and publish in-app product tours, tooltips, checklists and surveys, read analytics; free plan",
+  "documentation_url": "https://cueston.com/docs/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__CUESTON__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0b25d27ff62d43dc9b743139075c2437c6eae595fa6d3a835a487a0a15512fef"
+  }
+}

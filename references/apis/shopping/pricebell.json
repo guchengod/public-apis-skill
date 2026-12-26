@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "shopping/pricebell",
+  "name": "PriceBell",
+  "category": "Shopping",
+  "description": "Google Shopping product search, sellers and price history, compared across 33 countries",
+  "documentation_url": "https://www.pricebell.dev/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SHOPPING__PRICEBELL__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7b668eac5b72e7ec8b72715e5a86902f24355247a41d4031fcede4ff9f9380a2"
+  }
+}

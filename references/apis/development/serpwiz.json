@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/serpwiz",
+  "name": "SerpWiz",
+  "category": "Development",
+  "description": "Google Search and Google Maps results as JSON, up to 200 places per Maps query",
+  "documentation_url": "https://serpwiz.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__SERPWIZ__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d11f24b1731f840678ad0c06722ba350a627cbfd40faca087eb7b8fcb66377ad"
+  }
+}

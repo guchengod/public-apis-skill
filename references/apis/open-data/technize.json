@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/technize",
+  "name": "Technize",
+  "category": "Open Data",
+  "description": "Laptop RAM, SSD and battery upgrade facts per model, from linuxhw hardware reports, CC BY 4.0",
+  "documentation_url": "https://www.technize.com/api/v1/openapi.json",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c69581370ea80d314ab37d7bc1be40689cd927bf21eb8292a3e5f7c1b47688bd"
+  }
+}

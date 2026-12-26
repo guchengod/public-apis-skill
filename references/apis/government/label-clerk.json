@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "government/label-clerk",
+  "name": "Label Clerk",
+  "category": "Government",
+  "description": "18 public U.S. FDA food ingredient and food-contact inventories with parsed GRAS response letters",
+  "documentation_url": "https://labelclerk.com/docs/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "877d44f866075e2195899a30a6a5e373f0a2674be3b5b03efb0aeb4adf89c56a"
+  }
+}

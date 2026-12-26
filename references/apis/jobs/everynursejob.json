@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "jobs/everynursejob",
+  "name": "EveryNurseJob",
+  "category": "Jobs",
+  "description": "Open US nursing and healthcare jobs read from employers' own careers sites, with pay and filters",
+  "documentation_url": "https://everynursejob.com/api-docs/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "bd9baa9a0819d85a5bf6329c457a92c94a67cea892049e3e53422f327381c312"
+  }
+}

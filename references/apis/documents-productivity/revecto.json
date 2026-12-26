@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/revecto",
+  "name": "Revecto",
+  "category": "Documents & Productivity",
+  "description": "HTML or saved Mustache templates to tagged PDFs, with EU, US and APAC regions and a free tier",
+  "documentation_url": "https://docs.revecto.dev/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DOCUMENTS_PRODUCTIVITY__REVECTO__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a6641b4e5a08d9c4d7c7a1790d74fe82cf1cf808c1da08e05427c230f8f9a110"
+  }
+}

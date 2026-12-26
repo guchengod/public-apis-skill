@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/repairinfo",
+  "name": "repairinfo",
+  "category": "Open Data",
+  "description": "Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL",
+  "documentation_url": "https://www.repairinfo.app/en/data-and-api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0d0153d1f3b06a7e8723c672f14a426ae59750b6beae0d17ec97c7a6a2b474b0"
+  }
+}

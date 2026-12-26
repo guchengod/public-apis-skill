@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/rigveda",
+  "name": "Rigveda",
+  "category": "Books",
+  "description": "Accented Sanskrit hymns by mandala, sukta and mantra",
+  "documentation_url": "https://vedicscriptures.github.io/docs/rigveda/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "858a72716df39c498ab2676433977347c3a838fab16e35ccdab2787ca55bf8d2"
+  }
+}

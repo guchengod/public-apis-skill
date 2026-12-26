@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "weather/barowatch",
+  "name": "BaroWatch",
+  "category": "Weather",
+  "description": "Barometric pressure-drop velocity forecasts (96-hour) for migraine risk and fishing outlooks",
+  "documentation_url": "https://barowatch.com/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "88d60359b3f2a649a6a179674e0202dadc4d62fd8758bbbf59643bb845403106"
+  }
+}

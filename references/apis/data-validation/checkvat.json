@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "data-validation/checkvat",
+  "name": "CheckVAT",
+  "category": "Data Validation",
+  "description": "UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation",
+  "documentation_url": "https://checkvatnumber.co.uk/vat-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f995ead1fd70561094d86b966676132cc2c4725fecdba21cd13a82f742829678"
+  }
+}

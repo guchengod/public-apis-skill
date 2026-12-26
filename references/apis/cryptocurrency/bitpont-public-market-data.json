@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/bitpont-public-market-data",
+  "name": "Bitpont Public Market Data",
+  "category": "Cryptocurrency",
+  "description": "DeFi lending reserves, yield maturities and perpetual markets across blockchains",
+  "documentation_url": "https://www.bitpont.com/developers/free-access/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "32d33aaf84bd3be16feee58eaeeb3f6613c2b72f795ec130066d0a44f5e762b3"
+  }
+}

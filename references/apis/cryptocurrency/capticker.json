@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/capticker",
+  "name": "CapTicker",
+  "category": "Cryptocurrency",
+  "description": "Crypto prices from 13 exchanges, why coins moved, whale positions, liquidation levels, ETF flows",
+  "documentation_url": "https://capticker.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ad266d374433a9bb64662b686ad3e727f14b22592940a0944898e0877b53fb94"
+  }
+}

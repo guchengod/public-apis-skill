@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/hytaleone",
+  "name": "HytaleONE",
+  "category": "Games & Comics",
+  "description": "Hytale server search, live player counts and uptime history",
+  "documentation_url": "https://hytale.one/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "39525090f64cf979e00aa73669aa32ad8280e1c245cf6dd667ce2e80fe985673"
+  }
+}

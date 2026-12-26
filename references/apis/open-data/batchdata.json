@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "open-data/batchdata",
+  "name": "BatchData",
+  "category": "Open Data",
+  "description": "Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key",
+  "documentation_url": "https://developer.batchdata.com",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__OPEN_DATA__BATCHDATA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a5ac6d803a2f5dfa6d69da214dbded0ba3b0f2dfe8d457b70a1c0b98a7307631"
+  }
+}

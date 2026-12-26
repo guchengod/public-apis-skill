@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "science-math/auroraoval",
+  "name": "AuroraOval",
+  "category": "Science & Math",
+  "description": "Live NOAA SWPC solar wind, Kp index and aurora cloud-cover forecasts for 500+ viewing hubs",
+  "documentation_url": "https://auroraoval.com/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0f3d1170ca20757c0166a01846416907fe99f2ed3e43bffa661cc48fd8904a39"
+  }
+}

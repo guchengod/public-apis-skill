@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/qrcode-alligator",
+  "name": "QRCode Alligator",
+  "category": "Development",
+  "description": "Create dynamic QR codes and short links, change destinations after printing, read scan statistics",
+  "documentation_url": "https://qrcode-alligator.com/developers?utm_source=public-apis&utm_medium=dev_directory&utm_campaign=listings",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__QRCODE_ALLIGATOR__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0901e5c2c1cf2458e408f8d4c31d271825365d73faa19bdeaae1bc0f7dfb2c1c"
+  }
+}

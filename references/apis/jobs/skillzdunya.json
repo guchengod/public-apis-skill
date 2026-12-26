@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "jobs/skillzdunya",
+  "name": "SkillzDunya",
+  "category": "Jobs",
+  "description": "Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date",
+  "documentation_url": "https://github.com/Skillzdunya/jobs-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8b142f20354093cc45238529deb4da107d889ef33cacebc235a9934a0f0b86da"
+  }
+}

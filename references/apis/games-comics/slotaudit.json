@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/slotaudit",
+  "name": "SlotAudit",
+  "category": "Games & Comics",
+  "description": "Slot RTP as studios state it, counted demo rounds, and the RTP licensed casinos state",
+  "documentation_url": "https://slotaudit.com/data",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c4409dc73d48c84de2978385edb9014f75e22085815071de3c4b346afd1465ea"
+  }
+}

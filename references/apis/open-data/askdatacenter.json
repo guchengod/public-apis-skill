@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/askdatacenter",
+  "name": "askdatacenter",
+  "category": "Open Data",
+  "description": "Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents",
+  "documentation_url": "https://askdatacenter.com/hub/openapi.json",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1a16628f0406177e5b2bc0822363034e539aac543438fcd0cf40bfc5b154dfb6"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/searchapi",
+  "name": "SearchApi",
+  "category": "Development",
+  "description": "Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON",
+  "documentation_url": "https://www.searchapi.io/docs/google",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__SEARCHAPI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "704448c32873b21eb62837082e0aef7e8e5c4520e204db7becc89144e6971758"
+  }
+}

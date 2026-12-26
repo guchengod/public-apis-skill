@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/gp-digital-web-data",
+  "name": "GP Digital Web Data",
+  "category": "Development",
+  "description": "Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts",
+  "documentation_url": "https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__GP_DIGITAL_WEB_DATA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d33b09d443ec5c3a952fcaf804551f92cd4371fa9a91f80b880f30489de95931"
+  }
+}

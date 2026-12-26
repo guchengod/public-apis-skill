@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "health/oushodh",
+  "name": "Oushodh",
+  "category": "Health",
+  "description": "Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register",
+  "documentation_url": "https://oushodh.dev/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__HEALTH__OUSHODH__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "6511503e0d930a81b15527d3ca1535d5f65befb4ce353959981599e7815fb2ad"
+  }
+}

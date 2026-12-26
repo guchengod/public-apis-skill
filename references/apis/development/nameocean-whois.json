@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/nameocean-whois",
+  "name": "NameOcean WHOIS",
+  "category": "Development",
+  "description": "WHOIS/RDAP data of any domain as JSON: registrar, dates, status, nameservers, DNSSEC",
+  "documentation_url": "https://nameocean.net/developers/api/#op-whoisLookup",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__NAMEOCEAN_WHOIS__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2003fcf458ba6076685710e1f37304234bad07bf3f2da120088bd6878616eda0"
+  }
+}

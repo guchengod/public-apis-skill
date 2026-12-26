@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "health/reachout",
+  "name": "Reachout",
+  "category": "Health",
+  "description": "Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score",
+  "documentation_url": "https://reachout.kurtrasmussen.com/api/v1/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b711e303cdab25d3280b9d2dc007aa5eec80d4fba184a3ae370a1fb349bf811b"
+  }
+}

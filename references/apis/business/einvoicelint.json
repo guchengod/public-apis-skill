@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "business/einvoicelint",
+  "name": "EInvoiceLint",
+  "category": "Business",
+  "description": "Validate EU e-invoices (XRechnung, ZUGFeRD, Factur-X) incl. PDF/A-3, explained errors, no sign-up",
+  "documentation_url": "https://einvoicelint.com/#api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "93b6c552aeb3519ec3161bee54d3a10a4336864b497950108c534fee28036a68"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "business/deedz",
+  "name": "Deedz",
+  "category": "Business",
+  "description": "French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity",
+  "documentation_url": "https://www.deedz.fr/developpeurs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BUSINESS__DEEDZ__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ff484ab09e7f6ebe8fd5fb00dbd6a20b4cf898b324a99c8df7a23e5967d9d734"
+  }
+}

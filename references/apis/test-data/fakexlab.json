@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "test-data/fakexlab",
+  "name": "FakeXLab",
+  "category": "Test Data",
+  "description": "Fictional identity and address records for testing",
+  "documentation_url": "https://fakexlab.com/fake-data-api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "864acc34212022c06647cf665b271f6b95c7b0da4ea3f296a30bc21c4f55339b"
+  }
+}

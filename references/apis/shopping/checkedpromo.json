@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "shopping/checkedpromo",
+  "name": "CheckedPromo",
+  "category": "Shopping",
+  "description": "Promo codes for hosting, AI tools and eSIMs, each with its last check date and method",
+  "documentation_url": "https://checkedpromo.com/feed/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a7ed90af6620ce22ea78d0dad86975dfa6d00b82696de6bb977805206b560920"
+  }
+}

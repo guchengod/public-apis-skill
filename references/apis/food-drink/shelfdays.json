@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "food-drink/shelfdays",
+  "name": "ShelfDays",
+  "category": "Food & Drink",
+  "description": "Food storage times for pantry, fridge and freezer, with use-by date calculator",
+  "documentation_url": "https://shelfdays.nuttakul-sv.workers.dev/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "553a093dabd1fe66002a8becd4c310f5d5b5c0ad5ec27124f0de29fdbb8035f9"
+  }
+}

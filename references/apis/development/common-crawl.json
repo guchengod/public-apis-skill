@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/common-crawl",
+  "name": "Common Crawl",
+  "category": "Development",
+  "description": "Query petabytes of web crawl data by URL across monthly crawl indexes",
+  "documentation_url": "https://index.commoncrawl.org/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "331469886900ba67224a4c9ef9be60d32df1a990f2c7ea3b5ba18b44c01f5e4b"
+  }
+}

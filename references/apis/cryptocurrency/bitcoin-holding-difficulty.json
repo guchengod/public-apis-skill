@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/bitcoin-holding-difficulty",
+  "name": "Bitcoin Holding Difficulty",
+  "category": "Cryptocurrency",
+  "description": "Live 0-100 score of how hard it is to hold bitcoin, from 22 on-chain and market factors",
+  "documentation_url": "https://hollandparkcap.com/holding-difficulty-index",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5e04a569dce4de12abbe12e7c6a8c29ea9a5d8849e255cf10b98266d258e094c"
+  }
+}

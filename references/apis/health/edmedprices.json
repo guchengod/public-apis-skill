@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "health/edmedprices",
+  "name": "EDmedPrices",
+  "category": "Health",
+  "description": "US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated",
+  "documentation_url": "https://edmedprices.com/assistants",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c37e41b30afd96d4dc4f7e30d5e0e126ba114bdbc20e8017e6b9abf80d0abc18"
+  }
+}

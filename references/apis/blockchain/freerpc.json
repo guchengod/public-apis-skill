@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "blockchain/freerpc",
+  "name": "FreeRPC",
+  "category": "Blockchain",
+  "description": "Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains",
+  "documentation_url": "https://freerpc.com",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "35e5289b0388afbfd38e0ed6af6125e7c36a5fe606fd4bcffe9c3e2b790313bc"
+  }
+}

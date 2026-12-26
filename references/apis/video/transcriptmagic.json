@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "video/transcriptmagic",
+  "name": "TranscriptMagic",
+  "category": "Video",
+  "description": "Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing",
+  "documentation_url": "https://transcriptmagic.com/api/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__VIDEO__TRANSCRIPTMAGIC__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "29ca6b8de7a5712c7e798fba18da49d6a18de5aeb3cd9498bf77c0c3f430ee6e"
+  }
+}

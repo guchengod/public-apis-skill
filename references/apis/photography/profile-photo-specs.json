@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "photography/profile-photo-specs",
+  "name": "Profile Photo Specs",
+  "category": "Photography",
+  "description": "Profile picture sizes, file limits and formats for 28 platforms and passports, with sources",
+  "documentation_url": "https://narkis.ai/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3cbfb038620ea9e02f7c8bf592019c25a88c3242092b507e1cb0183ad6e9402f"
+  }
+}

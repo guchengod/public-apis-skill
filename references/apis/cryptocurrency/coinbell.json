@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/coinbell",
+  "name": "Coinbell",
+  "category": "Cryptocurrency",
+  "description": "Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers",
+  "documentation_url": "https://coinbell.org/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__CRYPTOCURRENCY__COINBELL__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5bd6a28bf55dbdccb25991841867afa6ee0e746436be7c8c1e8607f9e84d5dd2"
+  }
+}

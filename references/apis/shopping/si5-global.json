@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "shopping/si5-global",
+  "name": "SI5 Global",
+  "category": "Shopping",
+  "description": "Product name, brand, photo, category and Brazilian NCM/CEST tax codes by GTIN/EAN barcode",
+  "documentation_url": "https://global.si5.com.br/documentacao",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SHOPPING__SI5_GLOBAL__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "48f03cb5b1ef57adb30b5d9c9325c6bb9ca30ba89956622129277bd750c8bd26"
+  }
+}

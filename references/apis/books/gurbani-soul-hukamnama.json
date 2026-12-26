@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/gurbani-soul-hukamnama",
+  "name": "Gurbani Soul Hukamnama",
+  "category": "Books",
+  "description": "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang",
+  "documentation_url": "https://gurbanisoul.com/en/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "adf202961b04f6e719fdf46a504d1d77aec8274abe20835b2640da17b962128c"
+  }
+}

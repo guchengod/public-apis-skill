@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/ai-token-price",
+  "name": "AI Token Price",
+  "category": "Open Data",
+  "description": "AI model API prices, price history and daily price index",
+  "documentation_url": "https://aitokenprice.com/data",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ab5d5ad4ba62ce543a604702e0d707dd373460ed07b3f1da9f62e4644f6e7ff9"
+  }
+}

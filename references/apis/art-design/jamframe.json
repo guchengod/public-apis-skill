@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "art-design/jamframe",
+  "name": "JamFrame",
+  "category": "Art & Design",
+  "description": "Fill your design templates with data to render images, carousels, PDFs and MP4 videos",
+  "documentation_url": "https://jamframe.com/docs/api/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__ART_DESIGN__JAMFRAME__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e4f60eb5522849ee431906cb8acc162e25cc5e646c5e926f1bbf699867ddc103"
+  }
+}

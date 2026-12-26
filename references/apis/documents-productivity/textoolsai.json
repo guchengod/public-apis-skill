@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/textoolsai",
+  "name": "TexToolsAI",
+  "category": "Documents & Productivity",
+  "description": "Convert Markdown to sanitized HTML",
+  "documentation_url": "https://texttoolsai.org",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DOCUMENTS_PRODUCTIVITY__TEXTOOLSAI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "82840cffc32d6295c39a359ff34f625667d5e4a6802d73f49cac82f4ef2da066"
+  }
+}

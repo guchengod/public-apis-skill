@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "business/govseer",
+  "name": "Govseer",
+  "category": "Business",
+  "description": "EU CLP hazard label elements from a safety data sheet PDF, in the 24 official EU languages",
+  "documentation_url": "https://govseer.com/docs/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BUSINESS__GOVSEER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "9d77338382c5b7be097adf1b1c971bda2c0e95014f9530b5c512ae41a0236738"
+  }
+}

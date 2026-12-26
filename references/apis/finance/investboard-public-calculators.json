@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/investboard-public-calculators",
+  "name": "Investboard Public Calculators",
+  "category": "Finance",
+  "description": "Compound interest, fund fees, rebalancing, and German investment tax calculations",
+  "documentation_url": "https://investboard.com/calculators/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "bf45e6a89c039666850229a32f195dc17172dcf6f6488aa0978d6fbf4a43b69d"
+  }
+}

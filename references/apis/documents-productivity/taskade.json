@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/taskade",
+  "name": "Taskade",
+  "category": "Documents & Productivity",
+  "description": "Manage workspaces, projects, tasks, agents and automations with a bearer token or OAuth",
+  "documentation_url": "https://www.taskade.com/docs/rest",
+  "auth": {
+    "type": "OAuth",
+    "required": true,
+    "strategy": "bearer",
+    "credential_env": "PUBLIC_API__DOCUMENTS_PRODUCTIVITY__TASKADE__TOKEN"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "87cde9c151de8b244f535ef09fa12ef896a6c0785238b2a65f8e0732234be562"
+  }
+}

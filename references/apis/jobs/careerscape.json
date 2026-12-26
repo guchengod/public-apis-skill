@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "jobs/careerscape",
+  "name": "Careerscape",
+  "category": "Jobs",
+  "description": "Open jobs from a US staffing agency as JSON, XML, CSV and RSS, with pay and a custom feed builder",
+  "documentation_url": "https://data.cs-recruiters.com/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c0e5797f7cc96f5065bb534af1e5c212c7a867b071d684d7d6150027f3517cfe"
+  }
+}

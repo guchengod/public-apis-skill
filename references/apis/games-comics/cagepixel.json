@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/cagepixel",
+  "name": "CagePixel",
+  "category": "Games & Comics",
+  "description": "Daily and practice puzzle library: Killer Sudoku, Jigsaw Sudoku and Nonogram, with solutions",
+  "documentation_url": "https://cagepixel.com/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c8716c95a929e01d57863a35d371c6e3d5d16f165a1c8b3f73fbcd4af8ffce24"
+  }
+}

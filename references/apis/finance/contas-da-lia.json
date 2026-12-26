@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/contas-da-lia",
+  "name": "Contas da Lia",
+  "category": "Finance",
+  "description": "Brazilian payroll and tax calculations with 2026 tables: net salary, INSS, IRRF, severance, CBS",
+  "documentation_url": "https://contasdalia.com.br/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "4c3cb8b1094045cdfd25b7710b40763248e1c5eb059986a65aa75335675d7c7e"
+  }
+}

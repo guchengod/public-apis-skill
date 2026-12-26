@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/cloudbrowser",
+  "name": "Cloudbrowser",
+  "category": "Development",
+  "description": "Manage persistent Chrome browsers for agents with CDP connections, pause and fork",
+  "documentation_url": "https://cloudbrowser.tv/docs/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__CLOUDBROWSER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5b30d2a119193c480cb705512f39fa839fb6691810203c5e900c74b0baa84b9c"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "transportation/waymatrix",
+  "name": "WayMatrix",
+  "category": "Transportation",
+  "description": "Driving time and distance matrices, directions and isochrones for North America; ORS-compatible",
+  "documentation_url": "https://docs.waymatrix.io/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__TRANSPORTATION__WAYMATRIX__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ecae11d10fffaf0268dd565c057ac4b1be21326440233f79a194021b04790477"
+  }
+}

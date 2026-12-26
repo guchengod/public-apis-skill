@@ -4,7 +4,7 @@
   "name": "Image Upload",
   "category": "Photography",
   "description": "Image Optimization",
-  "documentation_url": "https://apilayer.com/marketplace/image_upload-api",
+  "documentation_url": "https://apilayer.com/developers/suite",
   "auth": {
     "type": "apiKey",
     "required": true,
@@ -22,6 +22,6 @@
   },
   "source": {
     "repository": "https://github.com/public-apis/public-apis",
-    "fingerprint": "861df7bf85867dfffbafbda80d2cf0cbfcc0fd4a15729a531729e7e4f6abdcbf"
+    "fingerprint": "a6147b19e4f10e5abf34128ea00a53bb79ab774505db0418c6a3685ed32855fd"
   }
 }

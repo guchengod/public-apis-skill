@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/vpsgrade",
+  "name": "VPSGrade",
+  "category": "Open Data",
+  "description": "VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources",
+  "documentation_url": "https://vpsgrade.com/openapi.json",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "94a4ac47fe0068f9adcbb7f99377fb97acc7d06012f79f34c5b1f9c599530ec3"
+  }
+}

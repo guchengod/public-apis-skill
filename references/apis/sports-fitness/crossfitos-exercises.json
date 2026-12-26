@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/crossfitos-exercises",
+  "name": "CrossFitOS Exercises",
+  "category": "Sports & Fitness",
+  "description": "3D exercise animations: the frames of every rep and a looping clip for 624 exercises, CC BY-SA 4.0",
+  "documentation_url": "https://crossfitos.com/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SPORTS_FITNESS__CROSSFITOS_EXERCISES__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e2e5ee95b3b1af605a23ac4e46d5feb6df18c4a65fbc34aff940086aa37db1f9"
+  }
+}

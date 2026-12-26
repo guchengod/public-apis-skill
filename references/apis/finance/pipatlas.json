@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/pipatlas",
+  "name": "PipAtlas",
+  "category": "Finance",
+  "description": "Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous",
+  "documentation_url": "https://pipatlas.com/api-docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d061608b4a12c3d9e788ecf1a8c320f29dc0e32d3e4e3d303c000b3bf73c4cd4"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "data-validation/eu-b2b-compliance",
+  "name": "EU B2B Compliance",
+  "category": "Data Validation",
+  "description": "Factur-X PDF/A-3, live OpenPeppol, 31 EU VAT & VIES, FR INSEE, SEPA pain.001 XML & EPC QR",
+  "documentation_url": "https://compliance.bltech.tech/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7cf238b29fe4d7d84966aa21b0634399a21209a0704ff326803a13a9ada7bc53"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "art-design/internet-aesthetics",
+  "name": "Internet Aesthetics",
+  "category": "Art & Design",
+  "description": "168 named visual styles with palettes, fonts, rules and credited references to real websites",
+  "documentation_url": "https://internetaesthetics.com/agents/#files",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2812e948100051e6475fbd642baf41cb0a4aab09eef9a63d8fa6674773b9dbd4"
+  }
+}

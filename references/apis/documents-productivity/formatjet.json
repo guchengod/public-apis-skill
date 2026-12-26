@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/formatjet",
+  "name": "FormatJet",
+  "category": "Documents & Productivity",
+  "description": "Convert images, PDFs, Office files, audio and video, and documents to Markdown, with a free tier",
+  "documentation_url": "https://formatjet.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DOCUMENTS_PRODUCTIVITY__FORMATJET__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3638ba88070cbaa88fe218728bb85a30ae47c04c86e14dc073c245ce72bcfebf"
+  }
+}

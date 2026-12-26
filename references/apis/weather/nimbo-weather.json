@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "weather/nimbo-weather",
+  "name": "Nimbo Weather",
+  "category": "Weather",
+  "description": "Minute-by-minute rain nowcast for Europe, next 3 hours at 2 km",
+  "documentation_url": "https://nimboweather.com/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__WEATHER__NIMBO_WEATHER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0b2137a189f447347ee3d31657550f44b8d0f164af6c1daa2cd5869317063a74"
+  }
+}

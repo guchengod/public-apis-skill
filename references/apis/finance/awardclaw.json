@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/awardclaw",
+  "name": "AwardClaw",
+  "category": "Finance",
+  "description": "US credit card welcome offer history, live transfer bonuses, bonuses since 2016, transfer partners",
+  "documentation_url": "https://www.awardclaw.com/mcp",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "68f783c71b1da34c3d36d255a8137b34e569e451b0a18005df92c8f0070baeb0"
+  }
+}

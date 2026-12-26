@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "personality/deeper-questions",
+  "name": "DEEPER Questions",
+  "category": "Personality",
+  "description": "250 deep conversation questions in English and Vietnamese, random or filtered by level and topic",
+  "documentation_url": "https://game.dientuductho.com/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "dd4146273fa04fa5df07e10d1e59f5542bee05d15ee7b0ae74e7f30945b71848"
+  }
+}

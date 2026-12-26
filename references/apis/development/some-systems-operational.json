@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/some-systems-operational",
+  "name": "Some Systems Operational",
+  "category": "Development",
+  "description": "Live status and open incidents for 250+ internet services, read from their official status pages",
+  "documentation_url": "https://somesystemsoperational.com/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "81aa882160b570c964208703782258a041293a846bfbf8c1e42fb2c2f9b2617c"
+  }
+}
