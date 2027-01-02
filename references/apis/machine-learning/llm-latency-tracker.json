@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/llm-latency-tracker",
+  "name": "LLM Latency Tracker",
+  "category": "Machine Learning",
+  "description": "Measured latency, time to first token and uptime of 40+ AI inference APIs, by region",
+  "documentation_url": "https://llmlatency.dev/data",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f0470da6fbf5f260f9ebbbad2043451d7571ad867771827b470ae21e5daab8e5"
+  }
+}

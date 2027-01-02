@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "vehicle/revvedupcars",
+  "name": "RevvedUpCars",
+  "category": "Vehicle",
+  "description": "Monthly cost to own 440+ new US cars: loan, insurance, maintenance and fuel, ranked",
+  "documentation_url": "https://revvedupcars.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "216653df39e58cb342bc55fb76a1c0d2ff6262a7b9839dc7bbc8d279923316f3"
+  }
+}

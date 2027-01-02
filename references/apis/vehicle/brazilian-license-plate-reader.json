@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "vehicle/brazilian-license-plate-reader",
+  "name": "Brazilian License Plate Reader",
+  "category": "Vehicle",
+  "description": "Read Brazilian license plates, old and Mercosul, from a car photo, with the likeliest readings",
+  "documentation_url": "https://placas.caldeiralab.dev.br/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8d90776f2bce1fd492a3307838dee88dc0d856f0cfb244f8ef611dc7bd7a11e1"
+  }
+}

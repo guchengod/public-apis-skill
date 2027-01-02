@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "environment/landfill-near-me",
+  "name": "Landfill Near Me",
+  "category": "Environment",
+  "description": "US landfills, transfer stations and drop-off sites by coordinates or ZIP",
+  "documentation_url": "https://landfill-near-me.com/data/api/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__ENVIRONMENT__LANDFILL_NEAR_ME__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "fec860209bd54d9628356beaaceb1de307ae75716bfd2cc8aff0225ac83c6b16"
+  }
+}

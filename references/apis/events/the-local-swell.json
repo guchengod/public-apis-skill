@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "events/the-local-swell",
+  "name": "The Local Swell",
+  "category": "Events",
+  "description": "Live verified local events across 42 US & Gulf metros via JSON, OpenAPI 3.1, RSS and MCP",
+  "documentation_url": "https://thelocalswell.com/about",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a268a884bce11e76c54e6180a25817cb4350bf2ba57868e05fef74d66ef6b873"
+  }
+}

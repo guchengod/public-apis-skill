@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "weather/meteosource",
+  "name": "Meteosource",
+  "category": "Weather",
+  "description": "Weather forecasts, alerts, 20 years of history and air quality for any location",
+  "documentation_url": "https://www.meteosource.com",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__WEATHER__METEOSOURCE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "fa483035115392cec620d601239e5d8f1278864716299e85fc1becbb61e2fcaa"
+  }
+}

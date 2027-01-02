@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/ismarketup-climate",
+  "name": "IsMarketUp Climate",
+  "category": "Cryptocurrency",
+  "description": "Daily crypto market index from -4 to +4, with full history in JSON and CSV",
+  "documentation_url": "https://ismarketup.com/climate",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2083709bc7843a6cc3b6af9119e14922fb097bbbe09101d945436bec129dffab"
+  }
+}

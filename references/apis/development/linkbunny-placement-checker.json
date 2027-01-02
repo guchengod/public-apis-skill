@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/linkbunny-placement-checker",
+  "name": "LinkBunny Placement Checker",
+  "category": "Development",
+  "description": "Check if a public page links to a given URL and report anchor text, rel and nofollow",
+  "documentation_url": "https://getlinkbunny.com/docs/placement-checker.md",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "6915aa55fd1fa1614f4afa63f4b604d6998a755b8485c73dd66641c9c29d571f"
+  }
+}

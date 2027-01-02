@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/crypto-papi",
+  "name": "Crypto Papi",
+  "category": "Cryptocurrency",
+  "description": "Crypto prices since 2011 in 170+ fiat currencies at central-bank rates, with OHLCV and conversion",
+  "documentation_url": "https://cryptopapi.dev/en/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__CRYPTOCURRENCY__CRYPTO_PAPI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "130d5567a82235962b6ea8b209f2b26979d832d3977e2290f606f54b100001c5"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "open-data/meridian-by-mountain-wave",
+  "name": "Meridian by Mountain Wave",
+  "category": "Open Data",
+  "description": "574.8M+ US and global public records across FDA, USPTO, SEC, ERISA, permits, and EPA",
+  "documentation_url": "https://meridian.mountainwave.ai/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__OPEN_DATA__MERIDIAN_BY_MOUNTAIN_WAVE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5c79de58e65ed649cff368f465d81b37cebc8258411e8520c6736b23baa1c4bf"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "email/sendfinery",
+  "name": "Sendfinery",
+  "category": "Email",
+  "description": "Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers",
+  "documentation_url": "https://sendfinery.com/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "806f1bd8a4fc469842a575739287ec7ce856486f528eab0f840ff28c98a4756b"
+  }
+}

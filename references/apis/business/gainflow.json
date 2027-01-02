@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "business/gainflow",
+  "name": "Gainflow",
+  "category": "Business",
+  "description": "Company logos by domain with a publishable token and a configurable fallback",
+  "documentation_url": "https://docs.gainflow.ai/guides/company-logo-api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BUSINESS__GAINFLOW__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c39d264a2e71a34fb8200dcc0045724b7ee14f51cce37624618d4e0b9313f82e"
+  }
+}

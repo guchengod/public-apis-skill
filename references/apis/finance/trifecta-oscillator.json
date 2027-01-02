@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/trifecta-oscillator",
+  "name": "Trifecta Oscillator",
+  "category": "Finance",
+  "description": "Daily close-based market-breadth oscillator reading as free JSON, history back to 1999",
+  "documentation_url": "https://github.com/trifectasignals/oscillator-feed",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7e88bf4a001ae6b9a7feebf32fd82f205573b8bbd305c207c4a781bc4ce9bf9c"
+  }
+}

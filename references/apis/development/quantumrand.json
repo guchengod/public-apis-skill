@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/quantumrand",
+  "name": "QuantumRand",
+  "category": "Development",
+  "description": "Random bytes, integers and floats from a quantum random number generator",
+  "documentation_url": "https://quantumrand.org/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__QUANTUMRAND__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7d0a4bec5494da07ad7d4fd7a1178a3e90c5bbf164c5146905144e7d6805da5e"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "currency-exchange/crozax",
+  "name": "CROZAX",
+  "category": "Currency Exchange",
+  "description": "Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR",
+  "documentation_url": "https://crozax.com/press#api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0a338e0d6f56d9ebd6d9762fb4f1c7d25547637c71c94265c99f08d8bf035dce"
+  }
+}

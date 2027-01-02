@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "news/clstr",
+  "name": "CLSTR",
+  "category": "News",
+  "description": "News coverage grouped into events and ongoing stories, with outlet counts and dated timelines",
+  "documentation_url": "https://clstr.news/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__NEWS__CLSTR__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "6fb6de835d316a5fdc970bcd8747575a85d5ccc82e4420691929dff1f9456898"
+  }
+}

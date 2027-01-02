@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "open-data/la-grande-carte",
+  "name": "La Grande Carte",
+  "category": "Open Data",
+  "description": "French cadastral parcels and communes: property sales, energy ratings, natural risks, census data",
+  "documentation_url": "https://lagrandecarte.fr/api-doc",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__OPEN_DATA__LA_GRANDE_CARTE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "50544b0dee69721c727a52394c11e1c258c9745997337a983573b66eabadb053"
+  }
+}

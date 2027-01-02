@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/errata-air-alerts",
+  "name": "Errata Air Alerts",
+  "category": "Open Data",
+  "description": "Air-danger alerts (UAV, missile) by Russian region from official and relay channels, with history",
+  "documentation_url": "https://api.errata.page/docs/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "32483204d4af76f43b548e0550ddc2146e3d05eb5a2e15a73cec28477750558b"
+  }
+}

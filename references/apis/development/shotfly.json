@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/shotfly",
+  "name": "Shotfly",
+  "category": "Development",
+  "description": "Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed",
+  "documentation_url": "https://shotfly.dev/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__SHOTFLY__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "19f84b77d1255a206977043a93d3b96c8fd05f84ec4e7ffc70a579bfe51c6f4d"
+  }
+}

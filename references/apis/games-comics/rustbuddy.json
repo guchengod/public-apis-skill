@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/rustbuddy",
+  "name": "RustBuddy",
+  "category": "Games & Comics",
+  "description": "Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history",
+  "documentation_url": "https://rustbuddy.dev/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__GAMES_COMICS__RUSTBUDDY__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2a2fd34c2f36e4bc8d317c69b443eb2412001b89bbaa6e13ab9cc1fd22ba310d"
+  }
+}

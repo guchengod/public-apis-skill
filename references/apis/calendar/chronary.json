@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "calendar/chronary",
+  "name": "Chronary",
+  "category": "Calendar",
+  "description": "Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds",
+  "documentation_url": "https://docs.chronary.ai",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__CALENDAR__CHRONARY__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f69f29cba173f31f8415039162054f955e5ea57821d4b04960d98b3ce2fc5def"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/enrichednow",
+  "name": "EnrichedNow",
+  "category": "Development",
+  "description": "Structured JSON records from 450+ ready-made scrapers across 200+ sites",
+  "documentation_url": "https://docs.enrichednow.com",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__ENRICHEDNOW__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "39d5926902aefac3b51117262dddb917461e253ee43033d9a6a4e7c16a1456d4"
+  }
+}

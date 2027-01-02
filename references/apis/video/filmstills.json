@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "video/filmstills",
+  "name": "filmstills",
+  "category": "Video",
+  "description": "Search real film stills by description, image or line of dialogue, and get clips of the shots",
+  "documentation_url": "https://filmstills.io/docs/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__VIDEO__FILMSTILLS__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c160b5ec3d77fd8c8b589f629405ba91a7f7e696ae906beb829189d7488b3dd5"
+  }
+}

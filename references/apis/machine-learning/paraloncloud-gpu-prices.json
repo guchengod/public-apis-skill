@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/paraloncloud-gpu-prices",
+  "name": "ParalonCloud GPU Prices",
+  "category": "Machine Learning",
+  "description": "Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s",
+  "documentation_url": "https://paraloncloud.com/resources/free-gpu-price-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "691232a49be501ac17eaf5bc32017377a7e96b62b44faaeca1fdb629ccb7dacd"
+  }
+}

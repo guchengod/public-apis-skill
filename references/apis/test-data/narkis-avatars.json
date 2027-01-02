@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "test-data/narkis-avatars",
+  "name": "Narkis Avatars",
+  "category": "Test Data",
+  "description": "Seedable placeholder avatars: realistic AI faces of people who don't exist, any size",
+  "documentation_url": "https://narkis.ai/developers/avatars",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "43b8e28cb5800784345da677b1b8078189123b5d083071e9ce1a4d8f39cd12ff"
+  }
+}

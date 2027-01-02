@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/upanishads",
+  "name": "Upanishads",
+  "category": "Books",
+  "description": "Isha, Kena and Katha Upanishads in Sanskrit with numbered mantras and invocations",
+  "documentation_url": "https://vedicscriptures.github.io/docs/upanishads/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "999fd347322e513b31997b4c748b561266a5ac3cd11ba28bb69d44c9b9d580d2"
+  }
+}

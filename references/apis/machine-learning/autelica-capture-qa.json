@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/autelica-capture-qa",
+  "name": "Autelica Capture QA",
+  "category": "Machine Learning",
+  "description": "Scores multi-camera robot-learning video per second as usable or unusable, with a free tier",
+  "documentation_url": "https://app.autelica.com/check/docs/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__MACHINE_LEARNING__AUTELICA_CAPTURE_QA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5babdd9b2d887688ec0ef3b6c077345c187d59902527c869b4dd4f16d9fd5df9"
+  }
+}

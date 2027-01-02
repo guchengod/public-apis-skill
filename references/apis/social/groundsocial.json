@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "social/groundsocial",
+  "name": "Groundsocial",
+  "category": "Social",
+  "description": "Public posts, comments, profiles and search from 77 social and web platforms as JSON",
+  "documentation_url": "https://groundsocial.dev/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SOCIAL__GROUNDSOCIAL__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7c04c8714474ea0e1fee4b2cb747527d28387b191b2a861c767dab4144ac56a6"
+  }
+}

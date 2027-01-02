@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/trustedrouter",
+  "name": "TrustedRouter",
+  "category": "Machine Learning",
+  "description": "OpenAI-compatible gateway to hundreds of LLMs from many vendors, with a free model and free tier",
+  "documentation_url": "https://trustedrouter.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__MACHINE_LEARNING__TRUSTEDROUTER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c9dfad242ae90a01ced170fc2d0072b0a1f6a1da8003aae955e679e35ef9b5fd"
+  }
+}

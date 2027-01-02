@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/ai-model-retirement-registry",
+  "name": "AI Model Retirement Registry",
+  "category": "Machine Learning",
+  "description": "Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file",
+  "documentation_url": "https://deadlinefix.com/ai-model-retirement#registry-json",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7b4d0611c05b73494958aa65fe59e3f85bd588fb77fc8f9794b05b06cf6df6b3"
+  }
+}

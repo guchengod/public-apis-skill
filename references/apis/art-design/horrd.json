@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "art-design/horrd",
+  "name": "Horrd",
+  "category": "Art & Design",
+  "description": "Search 3D models and PBR textures by provider and retrieve previews, licenses and file URLs",
+  "documentation_url": "https://horrd.com/developers/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "fbde8d6bc88ad4a1ec87981b73c1719b4b3c17c7faf4d6ca0e5a0e1e5407a7de"
+  }
+}

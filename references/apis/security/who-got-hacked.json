@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "security/who-got-hacked",
+  "name": "Who Got Hacked",
+  "category": "Security",
+  "description": "Breach records from US regulator filings and Have I Been Pwned, by organization or domain",
+  "documentation_url": "https://whogothacked.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a8e0a99a19b03f35bc4a18671068ea149864b7c8710265c88963128c1381bd9e"
+  }
+}

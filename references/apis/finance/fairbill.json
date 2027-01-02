@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/fairbill",
+  "name": "FairBill",
+  "category": "Finance",
+  "description": "Split bills equally, by shares or by item, with tax, tip and currency-aware rounding",
+  "documentation_url": "https://fairbill.nuttakul-sv.workers.dev/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "cce05b830e10ccaa1cc773986dc0be783f8a9d0b17c95a58cb2bf058be21c470"
+  }
+}

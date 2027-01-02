@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/slay-money",
+  "name": "Slay Money",
+  "category": "Cryptocurrency",
+  "description": "Polymarket and Hyperliquid HIP-4 prediction markets: search, quotes across both books, trading",
+  "documentation_url": "https://www.slay.money/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__CRYPTOCURRENCY__SLAY_MONEY__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "eef05793c0046b76bba74a5c5932c708e7795dc0fd6a843588c0111fd6878e1a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "security/hard-agent-check",
+  "name": "HARD Agent Check",
+  "category": "Security",
+  "description": "Check a company's agent card for lookalike domains and other risks",
+  "documentation_url": "https://api.hard.fyi/openapi.json",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ed98904c185f991cd13df551a4c422fc5d0a875660231496bdf0986c2132f0c0"
+  }
+}

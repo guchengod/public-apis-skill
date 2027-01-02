@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/querit",
+  "name": "Querit",
+  "category": "Development",
+  "description": "Search the web with site, language and date filters and extract page contents",
+  "documentation_url": "https://www.querit.ai/en/docs/reference/post",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__QUERIT__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "cfead7cec5d7a5d4269e68c88d38cd2cb6358c71b5eaa68c7a96c881ba4919c3"
+  }
+}

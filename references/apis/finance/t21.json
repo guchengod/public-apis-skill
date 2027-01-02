@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "finance/t21",
+  "name": "T21",
+  "category": "Finance",
+  "description": "Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time",
+  "documentation_url": "https://t21.one/en/developers/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FINANCE__T21__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8d84a1f37ea23dff49a42d1956e966df9e5ba26218aea1e582ca259ed4fb6d25"
+  }
+}

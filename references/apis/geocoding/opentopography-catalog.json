@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/opentopography-catalog",
+  "name": "OpenTopography Catalog",
+  "category": "Geocoding",
+  "description": "Find lidar point clouds and raster elevation datasets within a geographic bounding box",
+  "documentation_url": "https://portal.opentopography.org/apidocs/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "10e24122b42930d911a1aeed279b428080b160f3490920e012b6de373bb688e2"
+  }
+}

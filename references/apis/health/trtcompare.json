@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "health/trtcompare",
+  "name": "TRTcompare",
+  "category": "Health",
+  "description": "US online testosterone (TRT) clinic cash prices, first-year costs and public records",
+  "documentation_url": "https://trtcompare.co/data",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "87e3c07885b5dd1ae19ac00198d9ad6da7b3b62244dc7b185889ff6ea001268d"
+  }
+}

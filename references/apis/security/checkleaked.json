@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "security/checkleaked",
+  "name": "CheckLeaked",
+  "category": "Security",
+  "description": "Data-breach search by email, username, phone or domain, plus free k-anonymity password checks",
+  "documentation_url": "https://checkleaked.cc/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SECURITY__CHECKLEAKED__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d99f1f94570dc3725b5b53524d22d45c1b5c257cbb212fb26392c74ba1c4b404"
+  }
+}

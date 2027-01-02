@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/robotics-rankings",
+  "name": "Robotics Rankings",
+  "category": "Open Data",
+  "description": "Robot specs and robotics companies as static JSON/CSV, every value with its source URL, CC BY 4.0",
+  "documentation_url": "https://roboticsrankings.com/methodology/#data",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e0b600e88fe65408b820eeff7017f9e10736486ae8c411647c01f109b030dd51"
+  }
+}

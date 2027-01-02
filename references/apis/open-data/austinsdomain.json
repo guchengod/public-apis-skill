@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/austinsdomain",
+  "name": "AustinsDomain",
+  "category": "Open Data",
+  "description": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
+  "documentation_url": "https://austinsdomain.com/api/v1/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b35a8f0b07fb88d6f20b4cb587f50b51e16e17f4c925c822d0343109e4212938"
+  }
+}

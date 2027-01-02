@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "transportation/transportli",
+  "name": "Transportli",
+  "category": "Transportation",
+  "description": "Car shipping price ranges and carrier bids (price ranges need no key)",
+  "documentation_url": "https://transportli.com/auto-transport/car-shipping-api/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__TRANSPORTATION__TRANSPORTLI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3c7437d427444e570f07068036f7fea7e9514ac53aa5ee83340d3fca160d6f2f"
+  }
+}

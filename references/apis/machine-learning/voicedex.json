@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/voicedex",
+  "name": "Voicedex",
+  "category": "Machine Learning",
+  "description": "Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates",
+  "documentation_url": "https://voicedex.dev/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3725882381c7f95fb4c35b9ceb2964852ae3e5a04c7152c53058223fff3b369c"
+  }
+}

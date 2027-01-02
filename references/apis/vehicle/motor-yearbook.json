@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "vehicle/motor-yearbook",
+  "name": "Motor Yearbook",
+  "category": "Vehicle",
+  "description": "Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs",
+  "documentation_url": "https://motoryearbook.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1fadeefce89f973f9ee223f4e2a5373ade96a555dadc1635ef0bfb65eef7b9a9"
+  }
+}

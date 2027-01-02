@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "business/ukraine-builders",
+  "name": "Ukraine Builders",
+  "category": "Business",
+  "description": "Open tenders and signed contracts for Ukraine reconstruction as free JSON",
+  "documentation_url": "https://ukrainebuilders.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "886b90ca0634e006c473d0bb2896eac16062a334b1e82ddf6a4ed12826f73c33"
+  }
+}

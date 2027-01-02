@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/newminecraftservers",
+  "name": "NewMinecraftServers",
+  "category": "Games & Comics",
+  "description": "Minecraft server directory: search, address lookup, player-count history and service status",
+  "documentation_url": "https://newminecraftservers.net/minecraft-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0a12d1665e8274e31f29e206754babe6725d1dc71cbc401e2c26b33594630788"
+  }
+}

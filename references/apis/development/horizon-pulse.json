@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/horizon-pulse",
+  "name": "Horizon Pulse",
+  "category": "Development",
+  "description": "Pay-per-call APIs for AI agents via x402, with no signup or API key",
+  "documentation_url": "https://horizonpulse.dev/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "6a4960cfc3c731b6769a4c21050b9f88e919c69f31402d82bb817ba20f7c55c4"
+  }
+}

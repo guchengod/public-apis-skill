@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "finance/divr",
+  "name": "Divr",
+  "category": "Finance",
+  "description": "Dividends, dividend calendar and prices of listed companies in Spain, US, UK and the euro zone",
+  "documentation_url": "https://api.divr.es/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FINANCE__DIVR__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "06ca2e8a6634f73880521ecbadd7221b68d82ebfdcd58a5a0f76bdf2e9d7c29a"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "health/medtourism",
+  "name": "MedTourism",
+  "category": "Health",
+  "description": "Prices that clinics abroad publish, each with its source URL and check date",
+  "documentation_url": "https://medtourism.guide/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3943524f8422567c2b398cd779e166006feb0b8cbf266434f5fe596ad7d61648"
+  }
+}

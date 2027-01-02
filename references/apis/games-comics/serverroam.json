@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/serverroam",
+  "name": "ServerRoam",
+  "category": "Games & Comics",
+  "description": "Live player counts, votes and tags of Minecraft, FiveM and RedM servers",
+  "documentation_url": "https://serverroam.com/developers/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0e38893c2af92c388427f2619aab2627ce8cd0892f5a2248041b29b7bdf7c572"
+  }
+}

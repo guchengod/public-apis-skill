@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/ipidb",
+  "name": "IPIDB",
+  "category": "Geocoding",
+  "description": "IP geolocation, ASN, blacklist and MAC vendor lookup",
+  "documentation_url": "https://ipidb.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__GEOCODING__IPIDB__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c8c2235d2e04e8a553aba70feb477bd5e3a89057ebdd323f58cf7116650da443"
+  }
+}

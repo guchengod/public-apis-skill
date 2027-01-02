@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "anime/anibg",
+  "name": "AniBG",
+  "category": "Anime",
+  "description": "Anime background images without characters, searchable by place and time of day",
+  "documentation_url": "https://anibg.com/developers/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0c8e1ce376a82d0eb06c1cce01576f4eb277bec16c29baeabaf1676a1445a3dc"
+  }
+}

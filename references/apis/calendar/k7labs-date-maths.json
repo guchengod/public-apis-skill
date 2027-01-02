@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "calendar/k7labs-date-maths",
+  "name": "k7labs Date Maths",
+  "category": "Calendar",
+  "description": "ISO week numbers, business days that skip public holidays, and holiday lists",
+  "documentation_url": "https://k7labs.dev/dates/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "732b15b254f99e94af2fa5d0a991c654bc2f103fd3fd2f909ab2ccf3c6d13017"
+  }
+}

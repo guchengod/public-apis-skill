@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "dictionaries/marathi-shabdakosh",
+  "name": "Marathi Shabdakosh",
+  "category": "Dictionaries",
+  "description": "Bidirectional English-Marathi dictionary with word translations",
+  "documentation_url": "https://bitwisebro.github.io/Marathi-Shabdakosh/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e7111f751a2c3967b18e2c0e841f00474d5eb30bbf56424162eaead21faac7fb"
+  }
+}

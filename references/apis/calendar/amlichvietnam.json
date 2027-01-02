@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "calendar/amlichvietnam",
+  "name": "AmLichVietNam",
+  "category": "Calendar",
+  "description": "Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries",
+  "documentation_url": "https://amlichvietnam.vn/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "83b3e31f7b0ff8edd549b9e0076b003c9eea1874296ede0cf4550a65e1957071"
+  }
+}

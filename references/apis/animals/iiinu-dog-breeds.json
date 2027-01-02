@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "animals/iiinu-dog-breeds",
+  "name": "Iiinu Dog Breeds",
+  "category": "Animals",
+  "description": "Data on 1,000+ dog breeds in English and Japanese, via GraphQL",
+  "documentation_url": "https://github.com/doocts/iiinu-dog-breeds-api/blob/main/docs/api.md",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1f5737b8fd8b203a57943b8aea7a5160ffe005ac0c068a85869d131c83ba174a"
+  }
+}

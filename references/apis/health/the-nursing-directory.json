@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "health/the-nursing-directory",
+  "name": "The Nursing Directory",
+  "category": "Health",
+  "description": "US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs",
+  "documentation_url": "https://thenursingdirectory.com/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e519b619b0831242471ea454294513373549c5fc923d7aa8a6f0cc34d62d8a92"
+  }
+}

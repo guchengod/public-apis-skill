@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "calendar/habil",
+  "name": "Hàbil",
+  "category": "Calendar",
+  "description": "Holidays, business days and SLA due dates for 250 countries, plus Spanish legal deadlines",
+  "documentation_url": "https://habil-api.mute-bush-e248.workers.dev/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__CALENDAR__HABIL__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "6d987e4f4fed7d9242e248ca1b68598787ff012dac5c54b02bdc63cd988fa845"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/feel",
+  "name": "Feel",
+  "category": "Finance",
+  "description": "Buy and sell quotes for tokenized US stocks, compared across issuers and chains",
+  "documentation_url": "https://feel.cash/agents",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ee75e6a82fe74fa996fb841e88cc3f3022bec4c4b5ad135214b595d4b289c9e9"
+  }
+}

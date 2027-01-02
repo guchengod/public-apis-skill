@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/everyversion",
+  "name": "Everyversion",
+  "category": "Open Data",
+  "description": "Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256",
+  "documentation_url": "https://everyversion.net/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "af5852c3b852f0716c7af794e100f7b6280f08ff886da3a267bcb13cd1d47205"
+  }
+}

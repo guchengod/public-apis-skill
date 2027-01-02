@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "blockchain/zecblock",
+  "name": "ZecBlock",
+  "category": "Blockchain",
+  "description": "Zcash blocks, transactions, addresses, mempool and shielded pool balances",
+  "documentation_url": "https://zecblock.com/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d64de0fb2afd12c7a6dd3414c52fc9c0c0c31b44bc853683bec4483420cbe01a"
+  }
+}

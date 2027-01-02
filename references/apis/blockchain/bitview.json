@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "blockchain/bitview",
+  "name": "Bitview",
+  "category": "Blockchain",
+  "description": "Bitcoin on-chain metrics, blocks, mempool, fees and mining",
+  "documentation_url": "https://bitview.space/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b1283f5ca0db403a1e79cbb4a7b0c182776651bfe59db2c6b9058f59696ce825"
+  }
+}

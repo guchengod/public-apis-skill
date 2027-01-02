@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "photography/upscale-media",
+  "name": "Upscale Media",
+  "category": "Photography",
+  "description": "Upscale photos and images up to 4x, rebuilding detail instead of stretching pixels",
+  "documentation_url": "https://www.upscale-media.ai/api-docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__PHOTOGRAPHY__UPSCALE_MEDIA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b887a3673a446a37195374ea13aa4463ff0bd5e5293000764f597e7cffd9724a"
+  }
+}

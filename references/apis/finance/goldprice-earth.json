@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/goldprice-earth",
+  "name": "GoldPrice Earth",
+  "category": "Finance",
+  "description": "Live gold price in 199 countries with import duty, VAT and dealer premium",
+  "documentation_url": "https://goldprice.earth/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "42d745fc45c0442f3eac430fa80196ea0b3b37e49034241c6d5997178588e38f"
+  }
+}

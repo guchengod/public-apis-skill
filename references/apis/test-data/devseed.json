@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "test-data/devseed",
+  "name": "DevSeed",
+  "category": "Test Data",
+  "description": "Mock users, e-commerce and SaaS data with relations, simulated writes and error simulation",
+  "documentation_url": "https://www.devseedapi.com/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5ece3bca283f17f272e129690de7bc06beccf2f6d5b2ff2904595559b6b5d939"
+  }
+}

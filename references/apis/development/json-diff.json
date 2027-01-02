@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/json-diff",
+  "name": "JSON Diff",
+  "category": "Development",
+  "description": "Compare two JSON documents semantically, ignoring key order and formatting",
+  "documentation_url": "https://jsondiff.tools/json-diff/#json-diff-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "004dd6c3ac0880d49f007fc727a4421d75deed382e354890c2d7a175812f0479"
+  }
+}

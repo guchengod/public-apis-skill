@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/urlchart",
+  "name": "UrlChart",
+  "category": "Development",
+  "description": "Chart images from a URL, compatible with Google Image Charts; free tier without a key",
+  "documentation_url": "https://urlchart.com",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8b2f0cb2b22f43a1cc78221953511ca8295e653bcdf1eec36295bf0288c7d4e7"
+  }
+}

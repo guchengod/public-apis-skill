@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "security/fencer-intel",
+  "name": "Fencer Intel",
+  "category": "Security",
+  "description": "Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check",
+  "documentation_url": "https://intel.fencer.dev/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2f074688f1d0a993701248c9090cb14e417329462296ced369a80e0dff1a560f"
+  }
+}

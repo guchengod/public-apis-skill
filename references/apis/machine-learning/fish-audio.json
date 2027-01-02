@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/fish-audio",
+  "name": "Fish Audio",
+  "category": "Machine Learning",
+  "description": "Text-to-speech and voice cloning with REST and WebSocket endpoints; free tier",
+  "documentation_url": "https://docs.fish.audio/api-reference/introduction",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__MACHINE_LEARNING__FISH_AUDIO__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1e9ce652643d5630e087a31e74343f3d5198dde6312dbb1d5254a38b99afd0b1"
+  }
+}

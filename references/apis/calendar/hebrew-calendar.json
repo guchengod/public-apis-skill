@@ -11,8 +11,8 @@
     "strategy": "none"
   },
   "transport": {
-    "https": "no",
-    "cors": "unknown"
+    "https": "yes",
+    "cors": "yes"
   },
   "request": {
     "base_url": null,
@@ -20,6 +20,6 @@
   },
   "source": {
     "repository": "https://github.com/public-apis/public-apis",
-    "fingerprint": "8f907b60da9e369d195001ebdc23ff5dfa4dea193ed5c373538a6b300c458910"
+    "fingerprint": "1095f49163b89e8c97fa7af552a90f292a82092649a2e5f7bb644246cbf416ae"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/perpguard",
+  "name": "PerpGuard",
+  "category": "Cryptocurrency",
+  "description": "Hyperliquid open interest near its liquidation price, by asset, with sample coverage",
+  "documentation_url": "https://perpguard.com/partners#free-feed",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1c1d2d9a7c11cb799f386dc76aa0fe4d66bb41f9fd9b90e96b46caa4a85f7c1e"
+  }
+}

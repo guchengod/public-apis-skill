@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "events/suumer",
+  "name": "Suumer",
+  "category": "Events",
+  "description": "Local US events by town and date (trivia, live music, karaoke), each checked at its source",
+  "documentation_url": "https://suumer.com/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "61f1e16eb709cfe91c0a0b2d7fef9600e3ed1b185b239ed4876df5a20f3c925e"
+  }
+}

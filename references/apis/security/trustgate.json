@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "security/trustgate",
+  "name": "TrustGate",
+  "category": "Security",
+  "description": "MCP server trust monitoring: rug-pull & toxic-combination diffs",
+  "documentation_url": "https://trustgate.getingeniousai.com/openapi.json",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SECURITY__TRUSTGATE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "913e7500e3d233a718f0a106a2ef0c43a7cd37671e4364851dbf884a3945a7d2"
+  }
+}

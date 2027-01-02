@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/oddssocket",
+  "name": "OddsSocket",
+  "category": "Sports & Fitness",
+  "description": "Sports odds from 760+ bookmakers in 54 countries over REST and WebSocket, with a free plan",
+  "documentation_url": "https://oddssocket.com/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SPORTS_FITNESS__ODDSSOCKET__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5eb27d8712efa6b59cd61e1ff906b54d6e6b9967cae629ae1851e007f9fe0d57"
+  }
+}

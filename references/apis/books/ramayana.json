@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/ramayana",
+  "name": "Ramayana",
+  "category": "Books",
+  "description": "Verses of Valmiki's Ramayana with Sanskrit text, transliteration and translations",
+  "documentation_url": "https://bitwisebro.github.io/ramayana-api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3ee5ee2fef343bcc0c9994c0f5996d0934b928b40e6b70252d88da5441076d26"
+  }
+}

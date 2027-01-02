@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/polycool-polymarket",
+  "name": "Polycool Polymarket",
+  "category": "Finance",
+  "description": "Polymarket top traders, trader profiles, smart money, whale trades, leaderboard and market odds",
+  "documentation_url": "https://polycoolapp.com/polymarket-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "dc7403bddc4f2e0b1abc9021c0779cbb63282bd0ea66b1a38c3523edffbd364c"
+  }
+}

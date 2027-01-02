@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "calendar/dateclear",
+  "name": "DateClear",
+  "category": "Calendar",
+  "description": "Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale",
+  "documentation_url": "https://dateclear.nuttakul-sv.workers.dev/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "eb1618e6ba4ded46c314e982df88efcdd04b91c31e7f45ebe4a14af140bce677"
+  }
+}

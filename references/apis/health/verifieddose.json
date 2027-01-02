@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "health/verifieddose",
+  "name": "VerifiedDose",
+  "category": "Health",
+  "description": "US GLP-1 telehealth prices, each with the date we read it on the provider's own page",
+  "documentation_url": "https://verifieddose.com/data/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "acaeba56c09a247945dd7b4214d359add541652968925aab5771e2669f1188d2"
+  }
+}

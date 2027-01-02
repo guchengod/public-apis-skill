@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "books/bible-verse",
+  "name": "Bible Verse",
+  "category": "Books",
+  "description": "Bible text by reference in 1,000+ translations and 250+ languages, as JSON or plain text",
+  "documentation_url": "https://bibleverse-api.com/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BOOKS__BIBLE_VERSE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ba8ff158c8feab9215626a1f499ad784564eb4a84a7ebad76926d77eb1e54b3c"
+  }
+}

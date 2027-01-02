@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "music/bmiapi",
+  "name": "bmiapi",
+  "category": "Music",
+  "description": "Writers, publishers, society shares and publisher contacts for a song, from BMI Songview",
+  "documentation_url": "https://bmiapi.com/docs?ref=public-apis",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__MUSIC__BMIAPI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d6afed5d1d1ad548695827b90bbe65505f367b9402657eaeb213661f7886ba3f"
+  }
+}

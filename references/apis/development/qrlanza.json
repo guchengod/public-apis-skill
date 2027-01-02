@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/qrlanza",
+  "name": "QRlanza",
+  "category": "Development",
+  "description": "Static QR codes as SVG or PNG from one GET request, with size, colors and error correction",
+  "documentation_url": "https://qrlanza.com/free-qr-code-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5a771af8bcb2a3bfdac7d0e16fdd42ad472f973139f39b6f6568063973ec7e90"
+  }
+}

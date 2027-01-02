@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/stk",
+  "name": "STK",
+  "category": "Open Data",
+  "description": "Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0",
+  "documentation_url": "https://stk-evidence.com/docs#rules",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "fb9c02bce879389c185812db30599803556cc677001e6aa4cb19e1fc098d50ca"
+  }
+}

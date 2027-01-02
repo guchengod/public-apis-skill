@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/nomadswipe-city-places",
+  "name": "NomadSwipe City Places",
+  "category": "Open Data",
+  "description": "Monthly place counts with photo and opening-hours coverage for travel cities, CC BY 4.0",
+  "documentation_url": "https://nomadswipe.com/data/city-places.html",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "be8586fa43bfc2e103913ce0c04cac4fcfd23047ec849471736080211bd81638"
+  }
+}

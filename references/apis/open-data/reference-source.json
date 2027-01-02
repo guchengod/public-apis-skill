@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/reference-source",
+  "name": "Reference Source",
+  "category": "Open Data",
+  "description": "Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote",
+  "documentation_url": "https://referencesource.org/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2ddabbd3a8eb83594c95541329dabe851f2ce10140e0b03d8bd2350b6525d53d"
+  }
+}

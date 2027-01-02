@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "social/euler-stream",
+  "name": "Euler Stream",
+  "category": "Social",
+  "description": "TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data",
+  "documentation_url": "https://www.eulerstream.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SOCIAL__EULER_STREAM__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "df0cf9bc57ac0271a057b03b315f03b65def77ef4dddb749d635779479d5a79b"
+  }
+}

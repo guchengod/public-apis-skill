@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/leverage-ceiling",
+  "name": "Leverage Ceiling",
+  "category": "Cryptocurrency",
+  "description": "Daily highest leverage that 99% of real entries survived, 12 coins",
+  "documentation_url": "https://signalcheckerhq.org/leverage-ceiling/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e81c735f4f798bd61858a2d88f0c1edb952383018581c15db507bb5088078f42"
+  }
+}

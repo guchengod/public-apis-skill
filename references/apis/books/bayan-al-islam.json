@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/bayan-al-islam",
+  "name": "Bayan Al-Islam",
+  "category": "Books",
+  "description": "Multilingual educational content and resources about Islam",
+  "documentation_url": "https://www.byenah.com/swagger/index.html",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5b71d2e576800870d814469dfdafd854caa490200e05361a767546eb83bc26e5"
+  }
+}

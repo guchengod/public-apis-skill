@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/hai-composite",
+  "name": "HAI Composite",
+  "category": "Finance",
+  "description": "Daily history for an equal-weighted index of 53 AI stocks and its constituents",
+  "documentation_url": "https://happyai.today/developers/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "af0e75fdc3b0a8d762cf524bb73455fd40e9f33d9392011eb45003d2cc076bae"
+  }
+}

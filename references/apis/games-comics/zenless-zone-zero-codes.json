@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/zenless-zone-zero-codes",
+  "name": "Zenless Zone Zero Codes",
+  "category": "Games & Comics",
+  "description": "Active and expired Zenless Zone Zero redemption codes with rewards and dates",
+  "documentation_url": "https://zenlesscodes.com/about/#api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "4c683f26108f92efa00f7fd6787bee3f7c779a7fa5563180d53db3199859b510"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "blockchain/ergoscan",
+  "name": "ErgoScan",
+  "category": "Blockchain",
+  "description": "Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool",
+  "documentation_url": "https://api.ergoscan.me/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "69d9dafbd1aae791e541d9dd1b602063ecd86533d83ce1c0fe1c02d714aeae87"
+  }
+}

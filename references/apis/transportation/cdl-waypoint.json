@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "transportation/cdl-waypoint",
+  "name": "CDL Waypoint",
+  "category": "Transportation",
+  "description": "US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON",
+  "documentation_url": "https://cdldotguide.com/developers/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0725d45e42d0e8de4f390edb7cbc9585fc6d64eb57202865c93fe13a3b6a881a"
+  }
+}

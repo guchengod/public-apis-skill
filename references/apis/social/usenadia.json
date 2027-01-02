@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "social/usenadia",
+  "name": "UseNadia",
+  "category": "Social",
+  "description": "Schedule and publish posts to Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn, X and more",
+  "documentation_url": "https://usenadia.com/docs/public-api/introduction",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SOCIAL__USENADIA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "522a830cdf88eddd5542cc974569572e188fdfe974c4a470eeffec05061387f9"
+  }
+}

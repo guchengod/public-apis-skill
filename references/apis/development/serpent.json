@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/serpent",
+  "name": "Serpent",
+  "category": "Development",
+  "description": "Google and Bing search results as JSON, plus News, Images and Maps; 10 free calls to start",
+  "documentation_url": "https://apiserpent.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__SERPENT__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5dbac4d4a5a084691716166a883334b0c4097944a01b99b9e8ba11ec28d04e27"
+  }
+}

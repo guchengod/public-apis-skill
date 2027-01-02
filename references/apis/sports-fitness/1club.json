@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/1club",
+  "name": "1club",
+  "category": "Sports & Fitness",
+  "description": "Search sports clubs, gyms and studios, and find bookable court times with exact prices",
+  "documentation_url": "https://docs.1club.ai/api-reference/marketplace-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3ed4ee240b5ef6600786e7561490e37cdddf7fa3fb0597a659175aedbcc784d5"
+  }
+}

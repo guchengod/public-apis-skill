@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/web-checks",
+  "name": "Web checks",
+  "category": "Development",
+  "description": "Free website checks: AI visibility, security, accessibility, design and speed, with fix guides",
+  "documentation_url": "https://webchecks.app/integrations/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "cc486e111520e638edf2c0967d0766d9cd49dcc6583aec0b962ad1f7303c4687"
+  }
+}

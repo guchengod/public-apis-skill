@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/pc28",
+  "name": "PC28",
+  "category": "Open Data",
+  "description": "Canadian PC28 lottery: 121 days of draw history, sum/size/parity stats, omissions and streaks",
+  "documentation_url": "https://pc2f.cc/docs.html",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "317c7f3e81da2bfe70bfae3c08340a1c65b09afb423c6d4d737a820a02a74488"
+  }
+}

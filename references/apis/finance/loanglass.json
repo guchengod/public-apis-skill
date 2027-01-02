@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "finance/loanglass",
+  "name": "LoanGlass",
+  "category": "Finance",
+  "description": "Today's US mortgage offers from 1,000+ lenders, lender track records and a daily rate index",
+  "documentation_url": "https://www.loanglass.com/developers/api/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FINANCE__LOANGLASS__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "faffe9552cc9f4c341ccd813fb22bc553c1b1c3107ec6daf81b7a12b5c711e82"
+  }
+}

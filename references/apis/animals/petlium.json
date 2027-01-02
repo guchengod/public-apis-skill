@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "animals/petlium",
+  "name": "Petlium",
+  "category": "Animals",
+  "description": "Animal species, breeds, coat colors and scientific names in multiple languages",
+  "documentation_url": "https://petlium.dev/docs/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e133e4740e72cde7b981357358438e42a1e689e8123a281072e406e6c07fccce"
+  }
+}

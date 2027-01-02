@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/sleuthxbt",
+  "name": "SleuthXBT",
+  "category": "Cryptocurrency",
+  "description": "Onchain answers in plain English: token safety, wallet funding trails, Hyperliquid positions",
+  "documentation_url": "https://sleuthxbt.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__CRYPTOCURRENCY__SLEUTHXBT__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ecf9550261fae9354f27ca08fe01b265450fe47bb0a2c4e6a141a0c6a3326c93"
+  }
+}

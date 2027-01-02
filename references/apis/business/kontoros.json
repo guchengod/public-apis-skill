@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "business/kontoros",
+  "name": "Kontoros",
+  "category": "Business",
+  "description": "Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials",
+  "documentation_url": "https://www.kontoros.lt/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7711bcea8d8ab9a2a33a29731ca5de4d4632abca66a69b74563e05c9b15812f6"
+  }
+}

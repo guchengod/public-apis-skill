@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "text-analysis/tafqeet",
+  "name": "Tafqeet",
+  "category": "Text Analysis",
+  "description": "Numbers and money amounts to Arabic and English words for invoices and cheques, 20 currencies",
+  "documentation_url": "https://ahmed-abdelhamed.com/en/tools/tafqeet-api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3e53baf5c1c9b3cfb89e2b56ae3b8f9446b6f28620f24fff7eb3512b25ad08b3"
+  }
+}

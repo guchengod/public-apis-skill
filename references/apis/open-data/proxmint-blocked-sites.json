@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/proxmint-blocked-sites",
+  "name": "Proxmint Blocked Sites",
+  "category": "Open Data",
+  "description": "Which of the top 1,000 sites refuse datacenter IPs but open for residential ones, as JSON or CSV",
+  "documentation_url": "https://proxmint.com/free-proxies/blocked-sites",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a4684b8d0c99cf149ea050676a632ac44c3400684903164d6f04e190edc57418"
+  }
+}

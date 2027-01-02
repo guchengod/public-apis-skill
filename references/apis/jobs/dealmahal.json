@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "jobs/dealmahal",
+  "name": "DealMahal",
+  "category": "Jobs",
+  "description": "Who is hiring and what jobs pay, from employers' own job boards; free MCP server",
+  "documentation_url": "https://dealmahal.com/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "658013cdb72265fa0effdd3df76f6871d9416186a67ab5e5f7a4e672ba82c934"
+  }
+}

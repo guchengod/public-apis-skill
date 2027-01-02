@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/openquran",
+  "name": "OpenQuran",
+  "category": "Books",
+  "description": "Free AI search that returns Quran surah and verse references from a plain-language query",
+  "documentation_url": "https://openquran.app/en/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "5a5e0ebd67671d3386e69dd1c37fbce30ada308dcadff17996f483aa2a377241"
+  }
+}

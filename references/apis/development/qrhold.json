@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/qrhold",
+  "name": "QRHold",
+  "category": "Development",
+  "description": "Free QR code images as PNG or SVG from a GET request, with custom size, colors, margin and ECC",
+  "documentation_url": "https://qrhold.com/qr-code-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "ff39b0bdd4e79fedd256b4b8d4e78e05a702865ba1202d5d4f91518173b50381"
+  }
+}

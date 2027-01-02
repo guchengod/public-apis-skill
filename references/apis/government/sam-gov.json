@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "government/sam-gov",
+  "name": "SAM Gov",
+  "category": "Government",
+  "description": "SAM.gov entities, contract opportunities, exclusions and USAspending awards as JSON, free tier",
+  "documentation_url": "https://samgovapi.io/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__GOVERNMENT__SAM_GOV__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "08eb2b10affea6422c872575d975a32c965cd4af76f87596efa2af9854d2094a"
+  }
+}

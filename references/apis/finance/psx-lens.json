@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/psx-lens",
+  "name": "PSX Lens",
+  "category": "Finance",
+  "description": "Pakistan Stock Exchange quotes, dividends, financials and company announcements",
+  "documentation_url": "https://api.psxlens.com/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "41aed1cf2f663e8ddbe4ce997ac3e1973559362dd73859b40e91c8a334bd5959"
+  }
+}

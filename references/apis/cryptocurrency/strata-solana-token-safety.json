@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/strata-solana-token-safety",
+  "name": "Strata Solana Token Safety",
+  "category": "Cryptocurrency",
+  "description": "Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token",
+  "documentation_url": "https://strataagent.pythonanywhere.com/tools/token-check",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "4bfe0af02b77af0c3d978548ee089dff925948056d14a2d3b05097f4e37fc00a"
+  }
+}

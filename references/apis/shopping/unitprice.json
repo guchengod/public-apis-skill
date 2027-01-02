@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "shopping/unitprice",
+  "name": "UnitPrice",
+  "category": "Shopping",
+  "description": "Compare pack prices per kilogram, litre or item, including multipacks and deals",
+  "documentation_url": "https://unitprice.nuttakul-sv.workers.dev/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0499045582004fcfcfeb0b5c197b70741bc488244b7cc4d90da260097ee4ad0d"
+  }
+}

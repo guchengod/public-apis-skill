@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "email/emaildomaincheck",
+  "name": "EmailDomainCheck",
+  "category": "Email",
+  "description": "Disposable email domain check against four open blocklists, domain only",
+  "documentation_url": "https://emaildomaincheck.com/email-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f342e2229d00e92b1d293d2c678ac2f65f8dab43becd58b39550946945d6b377"
+  }
+}

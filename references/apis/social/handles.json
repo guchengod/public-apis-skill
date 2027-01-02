@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "social/handles",
+  "name": "Handles",
+  "category": "Social",
+  "description": "Public social data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn",
+  "documentation_url": "https://handlesapi.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SOCIAL__HANDLES__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8aff79fc36aa30f4540dca27de280b21a9a73ae752ecf3932d56f0afc6953a99"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/tariff-changes",
+  "name": "Tariff Changes",
+  "category": "Finance",
+  "description": "US import duty rates and landed cost estimates by product code and origin country",
+  "documentation_url": "https://tariffchanges.com/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "4992ffd597eea632a2b302236dae8f84e8a1235a43ea6de8abd08f40febe1ecc"
+  }
+}

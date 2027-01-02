@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "entertainment/blablagues",
+  "name": "Blablagues",
+  "category": "Entertainment",
+  "description": "Random jokes, funny pictures, videos and odd news in French",
+  "documentation_url": "https://www.blablagues.net/api.html",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "bd9630270bd0c224101542a8852babf9fcf94dd02dd42eced479fba603147093"
+  }
+}

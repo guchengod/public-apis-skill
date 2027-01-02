@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "art-design/favicons",
+  "name": "favicons",
+  "category": "Art & Design",
+  "description": "Any website's icon as a sandboxed 128x128 SVG with light/dark theme colors, plus 17 icon packs",
+  "documentation_url": "https://github.com/peleda-app/favicons/blob/main/docs/API.md",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "35b60ef5a41862ef2bbcab912168723e7645c497457b870afbf1450b9195dcb4"
+  }
+}

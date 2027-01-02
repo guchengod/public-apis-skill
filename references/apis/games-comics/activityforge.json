@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/activityforge",
+  "name": "ActivityForge",
+  "category": "Games & Comics",
+  "description": "Generate kids' activity puzzles (word searches, mazes, dot-to-dots) with verified answer keys",
+  "documentation_url": "https://rapidapi.com/aerolyf-global-holdings-llc-aerolyf-global-holdings-llc-default/api/activityforge",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__GAMES_COMICS__ACTIVITYFORGE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0b75bd45547ec6403ef7371a2d845a9fc05dda85279fae0ed74865e940be17c3"
+  }
+}

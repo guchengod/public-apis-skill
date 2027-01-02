@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "calendar/us-holiday-reference",
+  "name": "US Holiday Reference",
+  "category": "Calendar",
+  "description": "US federal holidays, observances, and daylight saving dates as free JSON",
+  "documentation_url": "https://api.usefulgoodsco.com/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d8bcadfbd8275e3a0264c05c6722e2ace9ea794b1b39c5ffc7b98a9b89339d6f"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/cubeyay",
+  "name": "Cubeyay",
+  "category": "Games & Comics",
+  "description": "Solve a 3x3 puzzle cube from a scramble or facelets, with each move explained in plain words",
+  "documentation_url": "https://cubeyay.com/cube-solver-api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "667f884a6525513bab754b5167a6db9e452ca0528fb916482ad5797465a35aa8"
+  }
+}

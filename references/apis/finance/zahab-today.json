@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/zahab-today",
+  "name": "Zahab Today",
+  "category": "Finance",
+  "description": "Live gold price per gram (24k, 22k, 21k, 18k) in the six Gulf states, Egypt and Jordan",
+  "documentation_url": "https://www.zahabtoday.com/api-docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a38dcb0798f4589a03b50f1801936317344a0c0bc1528eff6beb802952a2e915"
+  }
+}

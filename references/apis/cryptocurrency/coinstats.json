@@ -3,16 +3,18 @@
   "id": "cryptocurrency/coinstats",
   "name": "CoinStats",
   "category": "Cryptocurrency",
-  "description": "Crypto Tracker",
-  "documentation_url": "https://documenter.getpostman.com/view/5734027/RzZ6Hzr3?version=latest",
+  "description": "Crypto prices, market data, wallet balances and news",
+  "documentation_url": "https://coinstats.app/api-docs",
   "auth": {
-    "type": "none",
-    "required": false,
-    "strategy": "none"
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__CRYPTOCURRENCY__COINSTATS__API_KEY"
   },
   "transport": {
     "https": "yes",
-    "cors": "unknown"
+    "cors": "yes"
   },
   "request": {
     "base_url": null,
@@ -20,6 +22,6 @@
   },
   "source": {
     "repository": "https://github.com/public-apis/public-apis",
-    "fingerprint": "c750dbcdf067ce15a8838a1d550181007b4e996678a3b577aa63ad36019db70d"
+    "fingerprint": "a1b5074a0f848deab6d175e7ab887a5e9c140278be7f56cd56b96fb8a8193e7c"
   }
 }

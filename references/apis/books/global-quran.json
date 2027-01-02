@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "books/global-quran",
+  "name": "Global Quran",
+  "category": "Books",
+  "description": "Quran text with translations in many languages, tafsir and audio recitations",
+  "documentation_url": "https://docs.globalquran.com",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BOOKS__GLOBAL_QURAN__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "710c24f015736844a95d7d729c8c3d3a2519714b3424bc37fa6818c8e147689a"
+  }
+}

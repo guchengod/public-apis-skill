@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "transportation/milearc",
+  "name": "MileArc",
+  "category": "Transportation",
+  "description": "WGS-84 airport flight distance, duration, CO2 proxy, EU261 band and 4,080 airports",
+  "documentation_url": "https://flightmilecalculator.com/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "837d0aebafdb93d8672368b7fe82857a4a9a1b72c74c51dfad6e3a26ca2fd8d7"
+  }
+}

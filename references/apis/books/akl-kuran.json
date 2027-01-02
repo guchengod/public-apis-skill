@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "books/akl-kuran",
+  "name": "Akıl Kuran",
+  "category": "Books",
+  "description": "Quran text, Turkish translations, word analysis, Arabic roots and classical dictionaries",
+  "documentation_url": "https://github.com/alitura1/akilkuran-api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__BOOKS__AKL_KURAN__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f9b4a5613b7aeaaeb3ae0ca3f4a7f2be634b9de40161807e757c4a6f5b678e2a"
+  }
+}

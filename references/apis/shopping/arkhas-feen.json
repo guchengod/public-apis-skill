@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "shopping/arkhas-feen",
+  "name": "Arkhas Feen",
+  "category": "Shopping",
+  "description": "Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated",
+  "documentation_url": "https://arkhasfeen.com/api/v1/openapi.json",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d65146bf1e2243b6d8c248c4485b52c289a9c948bd115faf552cbc9e23850260"
+  }
+}

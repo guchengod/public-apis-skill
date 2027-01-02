@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "government/registry-pages",
+  "name": "Registry Pages",
+  "category": "Government",
+  "description": "Companies in the official registers of France, the UK and Norway: lookup, name search, VAT check",
+  "documentation_url": "https://registrypages.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a218318ec4d3303828d064ea69dfc042de01dafa21318ed5e733ae7790043479"
+  }
+}

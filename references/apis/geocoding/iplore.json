@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/iplore",
+  "name": "iplore",
+  "category": "Geocoding",
+  "description": "IP location, network, VPN, proxy, Tor and risk, plus domains, companies and reverse DNS",
+  "documentation_url": "https://ip.tn3w.dev/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "3d2beb4aef16e9a955657be1bbcba5ac926fb81a7acdb63280ab4d0b431b649d"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/which-district-india",
+  "name": "Which District India",
+  "category": "Geocoding",
+  "description": "Indian PIN codes to post offices, district and state; towns and villages to districts",
+  "documentation_url": "https://which-district-india.at01.io/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2cf8f7245c768f3ad3c943b85784f70aa47ec11a6496358edd4548571e11acf3"
+  }
+}

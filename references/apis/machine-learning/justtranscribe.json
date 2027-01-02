@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/justtranscribe",
+  "name": "JustTranscribe",
+  "category": "Machine Learning",
+  "description": "Timestamped transcripts with speaker labels from YouTube, TikTok links or audio and video files",
+  "documentation_url": "https://justtranscribe.ai/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__MACHINE_LEARNING__JUSTTRANSCRIBE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "281badc8e7117d28bfc441ce02171ce65d94edeb739232b00c00043063913415"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "security/agent-flight-recorder",
+  "name": "Agent Flight Recorder",
+  "category": "Security",
+  "description": "Tamper-evident hash-chained audit logs for AI agent actions",
+  "documentation_url": "https://flightrecorder.getingeniousai.com/openapi.json",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SECURITY__AGENT_FLIGHT_RECORDER__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "0ba366cb4e0769cdcd03d161d2f5a8636b36585599f5d6f03cd98e9a9c368ec9"
+  }
+}

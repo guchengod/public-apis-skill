@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "transportation/the-dwell",
+  "name": "The Dwell",
+  "category": "Transportation",
+  "description": "US port congestion: vessels waiting, container and rail dwell, port volumes and imports",
+  "documentation_url": "https://the-dwell.com/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b698a8c33eee36fd6288339f66fb5f0fbef09e466a61ed45e5d2944562dcc926"
+  }
+}

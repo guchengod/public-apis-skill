@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "animals/dog-image",
+  "name": "Dog Image",
+  "category": "Animals",
+  "description": "AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key",
+  "documentation_url": "https://dogimage.dev/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__ANIMALS__DOG_IMAGE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "73f03fd91ec9381e2600190a697c4da776d86e76ffd00a9015129cf85656abb3"
+  }
+}

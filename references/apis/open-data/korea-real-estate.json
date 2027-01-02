@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/korea-real-estate",
+  "name": "Korea Real Estate",
+  "category": "Open Data",
+  "description": "South Korean property sale and lease records from the government (MOLIT), in English",
+  "documentation_url": "https://api.koreapropertydata.com/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "43587ed1b1e38ff152cb6a3f318cefa23b990e7af7ec9548d7977c89751cdd7a"
+  }
+}

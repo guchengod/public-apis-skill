@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "science-math/paleobiology-database",
+  "name": "Paleobiology Database",
+  "category": "Science & Math",
+  "description": "Search fossil occurrences, collections and taxonomic records by location and geological age",
+  "documentation_url": "https://paleobiodb.org/data1.2/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "585485cd5c58ef465a109a505a37f6c9f7bf44404322985e72fde11318874338"
+  }
+}

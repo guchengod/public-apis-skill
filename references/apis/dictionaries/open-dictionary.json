@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "dictionaries/open-dictionary",
+  "name": "Open Dictionary",
+  "category": "Dictionaries",
+  "description": "English definitions, IPA, audio, etymologies and translations from Wiktionary",
+  "documentation_url": "https://opendictionary.dev/docs/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f33c5df4162b14d8342c4bdfb42586d49690fc5f7afefe72d9d84aceb73e1b36"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "open-data/cellect-data",
+  "name": "Cellect Data",
+  "category": "Open Data",
+  "description": "US municipal property tax rates, rents, building permits and zoning limits from public records",
+  "documentation_url": "https://www.cellect.ai/data/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a631a04dce6d8ae95400615dbbecfc2df322d2d9ffdd3c0543f0fb25b792efd0"
+  }
+}

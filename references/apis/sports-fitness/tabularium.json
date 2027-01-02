@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/tabularium",
+  "name": "Tabularium",
+  "category": "Sports & Fitness",
+  "description": "UFC odds since 2007, Kalshi and Polymarket trades, and official results since 1993",
+  "documentation_url": "https://tabularium.markets/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SPORTS_FITNESS__TABULARIUM__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b06080f6e0841de1da786d0832910b3995bf3067201c29ad46f65580dfabb0ac"
+  }
+}

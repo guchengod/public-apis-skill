@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "social/zernio",
+  "name": "Zernio",
+  "category": "Social",
+  "description": "Post to 11 social networks, answer DMs and comments, run ads on 12 networks and read analytics",
+  "documentation_url": "https://docs.zernio.com",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SOCIAL__ZERNIO__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "564d1d0f95e1450c34f5532c019c14bd2187fa1b00d94f920eff9f97ae2fcd88"
+  }
+}

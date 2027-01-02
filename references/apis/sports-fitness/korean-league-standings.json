@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/korean-league-standings",
+  "name": "Korean League Standings",
+  "category": "Sports & Fitness",
+  "description": "Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball",
+  "documentation_url": "https://thesportswave.net/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "fb0c62da50d2bc122cb79e429a5157928ae53eb03f786a6ca0b0b4656195e3a6"
+  }
+}

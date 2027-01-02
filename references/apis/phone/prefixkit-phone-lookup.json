@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "phone/prefixkit-phone-lookup",
+  "name": "prefixkit Phone Lookup",
+  "category": "Phone",
+  "description": "Country, number type, operator and region for any phone number from world numbering plans",
+  "documentation_url": "https://prefixkit.com/api-docs/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "b628ae22917ee379fce11e203f641bd6e802163f8f8c5b8a7f57b13c0a45f5c0"
+  }
+}

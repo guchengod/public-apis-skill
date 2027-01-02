@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "transportation/planetrack",
+  "name": "PlaneTrack",
+  "category": "Transportation",
+  "description": "Live and historical aircraft positions, flight history and US flight status from ADS-B and FAA data",
+  "documentation_url": "https://planetrack.ai/docs.html",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__TRANSPORTATION__PLANETRACK__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "290a3de0e7e9d2bc02a6d94d2a054d0e49c404f7f0943cbd99e2109310f41a35"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "security/epss",
+  "name": "EPSS",
+  "category": "Security",
+  "description": "Exploit Prediction Scoring System scores for CVEs, published daily by FIRST",
+  "documentation_url": "https://api.first.org/epss/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "bcf7d9be98918fd0c00f46ff5d018d4f9eb41283401090b23206658ef774cb88"
+  }
+}

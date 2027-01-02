@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "personality/presagiora",
+  "name": "Presagiora",
+  "category": "Personality",
+  "description": "Astrology: natal charts, transits, solar returns and synastry, readings in English and Spanish",
+  "documentation_url": "https://www.presagiora.com/en/developers",
+  "auth": {
+    "type": "X-Mashape-Key",
+    "required": true,
+    "strategy": "header",
+    "header": "X-Mashape-Key",
+    "credential_env": "PUBLIC_API__PERSONALITY__PRESAGIORA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c6d79e96b524c4facbfc70c15c126f40366f1947c00ecda97e1a48e134a61447"
+  }
+}

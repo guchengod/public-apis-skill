@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "phone/proweblook",
+  "name": "ProWebLook",
+  "category": "Phone",
+  "description": "Phone, WhatsApp, email, caller ID & IP verification APIs with free starter tier",
+  "documentation_url": "https://docs.proweblook.com/api-reference/phone-validation",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__PHONE__PROWEBLOOK__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "d2d75af16020096c5d514fbc7ab5b75cbe0ad7ce6fb1429d8c1587685b424150"
+  }
+}

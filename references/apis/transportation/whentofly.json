@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "transportation/whentofly",
+  "name": "Whentofly",
+  "category": "Transportation",
+  "description": "Cheapest flight fares by month, weekend or trip length, with booking links",
+  "documentation_url": "https://whentofly.io/free-flight-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "981dc9cd452db21a603d24643afd5bcec3bec25c9a0230a872e5bcc0df0544e1"
+  }
+}

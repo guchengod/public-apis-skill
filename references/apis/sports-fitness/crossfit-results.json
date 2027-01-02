@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/crossfit-results",
+  "name": "CrossFit Results",
+  "category": "Sports & Fitness",
+  "description": "CrossFit Open since 2011, the Games, athlete careers, workout scores and affiliate gyms",
+  "documentation_url": "https://crossfitapi.com/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SPORTS_FITNESS__CROSSFIT_RESULTS__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "41343e64b85b86b0e44255739f3c6febf330a259a507c1279b832575df97646a"
+  }
+}

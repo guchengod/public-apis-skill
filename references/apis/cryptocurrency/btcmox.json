@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/btcmox",
+  "name": "BTCMox",
+  "category": "Cryptocurrency",
+  "description": "Bitcoin fee estimates, order book slippage and perpetual funding calculations",
+  "documentation_url": "https://www.btcmox.com/api-documentation/#public-research-api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "c2b9662c33be77348f41a82be2df0806e6ac4130c602a2f39cacbc2769ffa142"
+  }
+}

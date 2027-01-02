@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "science-math/cosmodex",
+  "name": "CosmoDex",
+  "category": "Science & Math",
+  "description": "Galaxies, star systems, planets and moons with sizes, distances, atmospheres and sources",
+  "documentation_url": "https://cosmodex.nuttakul-sv.workers.dev/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f2fec39e99cbcd6d390da6bdc5e1ca8e394f25782e7557df4db0991493144903"
+  }
+}

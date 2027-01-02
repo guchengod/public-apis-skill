@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/12happy",
+  "name": "12happy",
+  "category": "Development",
+  "description": "Create uptime monitors and read incidents, uptime and response times; the free plan includes a key",
+  "documentation_url": "https://be.12hpy.com/docs/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__12HAPPY__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "32652c39b03e00f2051cad01de27c89ccb3508844a4d683a576a391d3df909ea"
+  }
+}

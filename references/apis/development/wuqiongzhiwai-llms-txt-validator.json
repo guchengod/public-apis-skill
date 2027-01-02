@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/wuqiongzhiwai-llms-txt-validator",
+  "name": "Wuqiongzhiwai llms.txt Validator",
+  "category": "Development",
+  "description": "Validate llms.txt drafts, detect soft-404 and missing files",
+  "documentation_url": "https://gate.wuqiongzhiwai.com/llms-check",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "77076ceec2b8effb58de5b5434d91cf3b1ab39fe01b15f1dce3db1962740cfa4"
+  }
+}

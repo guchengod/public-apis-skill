@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "personality/sagius-philosophy-quotes",
+  "name": "Sagius Philosophy Quotes",
+  "category": "Personality",
+  "description": "Philosophy quotes in 5 languages with quote of the day, misattributions filtered",
+  "documentation_url": "https://sagius.app/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e8b17c382e8a869fe1645ce86c07bade7479339a87c477191cfdf820a0392f92"
+  }
+}

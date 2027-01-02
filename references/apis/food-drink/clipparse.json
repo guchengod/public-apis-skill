@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "food-drink/clipparse",
+  "name": "ClipParse",
+  "category": "Food & Drink",
+  "description": "Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram)",
+  "documentation_url": "https://docs.clipparse.com/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__FOOD_DRINK__CLIPPARSE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "edfaf2bd0ad8854b23287092a5f023db4aba4e5530874ac8f91109de65c07876"
+  }
+}

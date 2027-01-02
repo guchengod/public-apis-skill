@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "url-shorteners/siz-la",
+  "name": "siz.la",
+  "category": "URL Shorteners",
+  "description": "URL shortener with QR codes, link-in-bio pages and click stats",
+  "documentation_url": "https://siz.la/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__URL_SHORTENERS__SIZ_LA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2a30c4812c5284b6bd6c18620d03f721b36c16eda49a6380ca1b1c9ea9d38cfb"
+  }
+}

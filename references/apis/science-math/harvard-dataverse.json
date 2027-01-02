@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "science-math/harvard-dataverse",
+  "name": "Harvard Dataverse",
+  "category": "Science & Math",
+  "description": "Search public research datasets, files and collections in Harvard Dataverse",
+  "documentation_url": "https://guides.dataverse.org/en/latest/api/search.html",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "30e6aba5475c8a8b776400d721cde53b3e1f46c51c95e5b131b3e938b2949349"
+  }
+}

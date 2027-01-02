@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "authentication-authorization/studid",
+  "name": "Studid",
+  "category": "Authentication & Authorization",
+  "description": "Verify students and staff through their university login (SAML/eduGAIN), no account needed",
+  "documentation_url": "https://studid.io/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8511bec0ae36207d1cb4e70dd96c0b392eb69cf0151a7b07e0de40bad0d9d5c3"
+  }
+}

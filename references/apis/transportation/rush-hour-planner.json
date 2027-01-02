@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "transportation/rush-hour-planner",
+  "name": "Rush Hour Planner",
+  "category": "Transportation",
+  "description": "Hourly drive-time forecast and best departure for road routes in the US, UK and Canada",
+  "documentation_url": "https://rushhourplanner.com/openapi.json",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a013c9d25cc54ef195763928cdf329cb7812d1d128e936d65899672b641a1e80"
+  }
+}

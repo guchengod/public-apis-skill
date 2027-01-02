@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/lasiimov-rug-check",
+  "name": "LASIIMOV Rug Check",
+  "category": "Cryptocurrency",
+  "description": "Rug-pull warning signs of any memecoin, badge image and daily crash data",
+  "documentation_url": "https://lasiimov.com/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8a22472c0bb9d21da96b774bb4103d25fb9270cf34832e983442ad6ad64fb488"
+  }
+}

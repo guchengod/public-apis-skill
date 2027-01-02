@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "science-math/feutex",
+  "name": "FeuTex",
+  "category": "Science & Math",
+  "description": "Convert units of measurement and look up supported conversion pairs",
+  "documentation_url": "https://feutex.com/developers/api-reference/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "99d6390294d1895c574f6a9f1959365d55a031349248428508739712ee456ec8"
+  }
+}

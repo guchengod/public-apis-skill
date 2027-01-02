@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "geocoding/mapricot",
+  "name": "Mapricot",
+  "category": "Geocoding",
+  "description": "Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days",
+  "documentation_url": "https://mapricot.com/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__GEOCODING__MAPRICOT__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7ce4dc81bd73e29d1f102ba0f9eaf640fbc1245dbf47c9310efb85513e5698a4"
+  }
+}

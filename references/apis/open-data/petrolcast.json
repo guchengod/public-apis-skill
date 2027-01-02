@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "open-data/petrolcast",
+  "name": "PetrolCast",
+  "category": "Open Data",
+  "description": "Official fuel prices by country, with history, forecasts and their accuracy record",
+  "documentation_url": "https://petrolcast.com/developers",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__OPEN_DATA__PETROLCAST__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7424131d74bb3bbccaa34a958f4455c1839be8ab82736ea37ce4326de13b9397"
+  }
+}

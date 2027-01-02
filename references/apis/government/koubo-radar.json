@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "government/koubo-radar",
+  "name": "Koubo Radar",
+  "category": "Government",
+  "description": "Japanese municipal public procurement notices (open sample, no key)",
+  "documentation_url": "https://koubo-radar-ivory.vercel.app/agents/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "24cb3d9943df4095d2740bc25f9d368da156cc0a3ddd70d8ad8a75301c4ada7e"
+  }
+}

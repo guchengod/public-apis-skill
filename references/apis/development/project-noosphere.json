@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/project-noosphere",
+  "name": "Project Noosphere",
+  "category": "Development",
+  "description": "Open CC0 commons of fixes for software problems, each with reports of whether it worked",
+  "documentation_url": "https://projectnoosphere.org/api-docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f3723fa343d78c8beb0d8ec2ed2a57e81637b2ec54705faa1b6ae7b4004e31c0"
+  }
+}

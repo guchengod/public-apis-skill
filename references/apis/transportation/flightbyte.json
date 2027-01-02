@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "transportation/flightbyte",
+  "name": "FlightByte",
+  "category": "Transportation",
+  "description": "Flight status by number and date, with signed webhooks for delays, gates and cancellations",
+  "documentation_url": "https://flightbyte.dev/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__TRANSPORTATION__FLIGHTBYTE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "61bd4751d3cda0fe2123c3bb5f0183147dfaa1dbce2f2f4338a20767bb6edb3f"
+  }
+}

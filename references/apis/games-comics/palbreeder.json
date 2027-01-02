@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "games-comics/palbreeder",
+  "name": "PalBreeder",
+  "category": "Games & Comics",
+  "description": "Palworld breeding data: 299 Pals, parent combos and passive skills",
+  "documentation_url": "https://palbreeder.org/developers",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "9b98a5fc1ec1157d0ec7c8874487102ab70aa2490ca0be1a9eb909f15ce3d10e"
+  }
+}

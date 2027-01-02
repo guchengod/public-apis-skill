@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "shopping/commercelogica",
+  "name": "Commercelogica",
+  "category": "Shopping",
+  "description": "E-commerce software plans, prices and US marketplace seller fees",
+  "documentation_url": "https://commercelogica.com/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "87a1c8087ef1fcbce258882ff0a41c26a258eefe6877dc380ff8bc5a72ee1e65"
+  }
+}

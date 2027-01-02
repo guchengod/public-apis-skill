@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "photography/removezero",
+  "name": "RemoveZero",
+  "category": "Photography",
+  "description": "Server-side AI background removal API with e-commerce presets, defringe, and sticker outlines",
+  "documentation_url": "https://removezero.com/api-docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__PHOTOGRAPHY__REMOVEZERO__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "1117dc84320da79ddaa7fa9c673725639dfe5aa34ab837a2e779245cb54662a2"
+  }
+}

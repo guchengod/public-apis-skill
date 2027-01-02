@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "animals/pet-import-guide",
+  "name": "Pet Import Guide",
+  "category": "Animals",
+  "description": "Pet import rules for 350 routes, checked against official sources",
+  "documentation_url": "https://petimportguide.com/api/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "881c8b30160203adaf093f4320dd11450a04cbf379a917bae0aecedb04b8ad9f"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/mintme",
+  "name": "MintMe",
+  "category": "Cryptocurrency",
+  "description": "Crypto exchange and token creator: open market summary, ticker, order book and trades",
+  "documentation_url": "https://www.mintme.com/dev/documentation/v2",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "46c3b89f71fa14ee7f0a418c8ec5baa849f18748846f8cd5c550137968e4ed7b"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "government/india-gi-tags",
+  "name": "India GI Tags",
+  "category": "Government",
+  "description": "Official IP India Geographical Indications registry covering 684 GI products across 34 states/UTs",
+  "documentation_url": "https://india-gi-tags-api.vercel.app/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f6e83ae84c2ffad9eed610fb4f6a835aa6ac4cc10dd98a51d38848c7791278d8"
+  }
+}

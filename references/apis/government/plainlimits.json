@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "government/plainlimits",
+  "name": "PlainLimits",
+  "category": "Government",
+  "description": "US FHA and conforming loan limits, HUD income limits and Fair Market Rents by county and ZIP",
+  "documentation_url": "https://plainlimits.com/developers/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a1064711020061806ed68f885b4d35e371222f0a06a0a7e1ce58059ef982ac86"
+  }
+}

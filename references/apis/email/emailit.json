@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "email/emailit",
+  "name": "Emailit",
+  "category": "Email",
+  "description": "EU-hosted transactional email API, inbound email, webhooks and DMARC (3,000 free/mo)",
+  "documentation_url": "https://emailit.com/docs/api-reference/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__EMAIL__EMAILIT__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "db5664946199373fc65e0d463f921ce0cba3de4e3dc0b8fa5ee715819be35899"
+  }
+}

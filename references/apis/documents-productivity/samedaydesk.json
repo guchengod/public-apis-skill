@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "documents-productivity/samedaydesk",
+  "name": "SameDayDesk",
+  "category": "Documents & Productivity",
+  "description": "Read one public page as Markdown. Five free reads per IP per day",
+  "documentation_url": "https://agents.samedaydesk.com/md/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8cfd4e40a92acf2f75d0169170c8b98c164f88124f43d2369eb27af152d9b4bd"
+  }
+}

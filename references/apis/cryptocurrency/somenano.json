@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/somenano",
+  "name": "SomeNano",
+  "category": "Cryptocurrency",
+  "description": "Free public Nano (XNO) node RPC: account balances, history, blocks and network status",
+  "documentation_url": "https://node.somenano.com",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f196927945fb4c6958435fae6a4ee492198d8640924a6dc232e34311faff2112"
+  }
+}

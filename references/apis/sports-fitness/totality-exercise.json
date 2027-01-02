@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/totality-exercise",
+  "name": "Totality Exercise",
+  "category": "Sports & Fitness",
+  "description": "Gym exercises with setup steps, coaching cues, muscles, equipment and animated videos",
+  "documentation_url": "https://totality360.com.au/api.html",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SPORTS_FITNESS__TOTALITY_EXERCISE__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "2209fd61dc10413a6b0ac0a1131d977a6db30bb2a870362081e386f7dcd6495a"
+  }
+}

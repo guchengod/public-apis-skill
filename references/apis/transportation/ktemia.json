@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "transportation/ktemia",
+  "name": "Ktemia",
+  "category": "Transportation",
+  "description": "Flight, hotel and car rental prices from 100+ airlines and booking sites, with booking links",
+  "documentation_url": "https://www.ktemia.com/docs/api/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__TRANSPORTATION__KTEMIA__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e9dc679e17ac8866b0d5a58ab3245b5de48fd48e02a18bcb6020cb9820a6d6ee"
+  }
+}

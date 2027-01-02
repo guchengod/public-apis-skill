@@ -4,7 +4,7 @@
   "name": "Checkiday - National Holiday",
   "category": "Calendar",
   "description": "Industry-leading holiday data with over 5,000 holidays and thousands of descriptions",
-  "documentation_url": "https://apilayer.com/marketplace/checkiday-api",
+  "documentation_url": "https://apilayer.com/developers/suite",
   "auth": {
     "type": "apiKey",
     "required": true,
@@ -22,6 +22,6 @@
   },
   "source": {
     "repository": "https://github.com/public-apis/public-apis",
-    "fingerprint": "40bc54dc32a3a843a402a799b427b12e9d7fce37ecbd736f0686a642764fea25"
+    "fingerprint": "a4308ab156db466ea787853ae476618594f7dc8033f12a3c9f266efd5cb563e3"
   }
 }

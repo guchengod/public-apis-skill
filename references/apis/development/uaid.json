@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "development/uaid",
+  "name": "uaid",
+  "category": "Development",
+  "description": "Browser, system, device or crawler from a user agent, and whether a crawler is genuine",
+  "documentation_url": "https://ua.tn3w.dev/docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e104fcb18d78728f0a10c489e0375ef79099c28e72e5cb7b0d9cef6e60b118f8"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "development/solidping",
+  "name": "SolidPing",
+  "category": "Development",
+  "description": "Create and run uptime checks, read results and incidents, manage status pages, with a free tier",
+  "documentation_url": "https://docs.solidping.io/api",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__DEVELOPMENT__SOLIDPING__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "unknown"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "f108f2fba6be363bfba5760d52c89ca0eadfce40da19acb0f16a4d02c3ff0748"
+  }
+}

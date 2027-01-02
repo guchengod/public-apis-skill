@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "finance/sheru-wealth",
+  "name": "Sheru Wealth",
+  "category": "Finance",
+  "description": "Fundamentals, ratios, shareholding and filings for 2,650 NSE (India) companies as free JSON",
+  "documentation_url": "https://www.sheruwealth.com/api-docs",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "cc82d139ff316030912fbd21aefd89439e2b76be2b2cc7978b9f980cea7d8911"
+  }
+}

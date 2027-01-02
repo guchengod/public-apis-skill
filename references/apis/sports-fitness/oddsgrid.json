@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/oddsgrid",
+  "name": "OddsGrid",
+  "category": "Sports & Fitness",
+  "description": "Football odds, live and pre-match, with closing prices, history and match stats",
+  "documentation_url": "https://oddsgrid.dev/docs/",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__SPORTS_FITNESS__ODDSGRID__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "aee417349262f952da07360af3bb3723d1079538cb1584cf671d88b2ca4acb04"
+  }
+}

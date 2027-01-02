@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "email/fake-email",
+  "name": "Fake Email",
+  "category": "Email",
+  "description": "Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link",
+  "documentation_url": "https://fake-email.pro/api/docs",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__EMAIL__FAKE_EMAIL__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "a83807b6b038c592f8b4d1ce15c11021f1d49d15bb3df1226bd40402e384af17"
+  }
+}

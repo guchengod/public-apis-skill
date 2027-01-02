@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "cryptocurrency/curvecheck",
+  "name": "CurveCheck",
+  "category": "Cryptocurrency",
+  "description": "Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge",
+  "documentation_url": "https://memecoin-launch-production.up.railway.app/api",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "219ec48bffcc9926743eab53320dfe1034c899e63cec1f3cf51752f42d9bf0b8"
+  }
+}

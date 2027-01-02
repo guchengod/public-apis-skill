@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "food-drink/espresso-map",
+  "name": "Espresso Map",
+  "category": "Food & Drink",
+  "description": "US and Canadian cafés searchable by house espresso, machine and location",
+  "documentation_url": "https://espressomap.app/agents",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "no"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "8736267b6bd5bb9abf1d4432b3ed3d3f178958869e7f4f96d99c3788c53e7b26"
+  }
+}

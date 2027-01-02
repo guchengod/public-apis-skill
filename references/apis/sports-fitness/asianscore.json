@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "sports-fitness/asianscore",
+  "name": "AsianScore",
+  "category": "Sports & Fitness",
+  "description": "Pre-match football and NBA win probabilities locked with SHA-256 hashes and Brier scores",
+  "documentation_url": "https://github.com/AIYIXIU/asianscore-xg-ledger-dataset",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "398fc6a4a790e64b11a7a4721f654e4cecdc199dabeafae0bc95f9e30d31c790"
+  }
+}

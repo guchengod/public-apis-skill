@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "id": "machine-learning/agnost-ai",
+  "name": "Agnost AI",
+  "category": "Machine Learning",
+  "description": "Capture AI agent conversations and traces, then query evals, datasets, experiments and tool errors",
+  "documentation_url": "https://docs.agnost.ai/developer-resources",
+  "auth": {
+    "type": "apiKey",
+    "required": true,
+    "strategy": "configurable",
+    "header": null,
+    "credential_env": "PUBLIC_API__MACHINE_LEARNING__AGNOST_AI__API_KEY"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "7abf450be2c7037af9d1ddd466e5d7acd6dfc5ebd64fbb5211bfdf5cac6af670"
+  }
+}

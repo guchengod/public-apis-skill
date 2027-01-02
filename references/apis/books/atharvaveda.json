@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "id": "books/atharvaveda",
+  "name": "Atharvaveda",
+  "category": "Books",
+  "description": "Shaunaka Samhita in Sanskrit by kanda, sukta and mantra",
+  "documentation_url": "https://vedicscriptures.github.io/docs/atharvaveda/",
+  "auth": {
+    "type": "none",
+    "required": false,
+    "strategy": "none"
+  },
+  "transport": {
+    "https": "yes",
+    "cors": "yes"
+  },
+  "request": {
+    "base_url": null,
+    "default_method": "GET"
+  },
+  "source": {
+    "repository": "https://github.com/public-apis/public-apis",
+    "fingerprint": "e23d6bdf1c8ac925e4a6831822b51274e0bd4b78843582b11701cbb972f8b4b8"
+  }
+}
